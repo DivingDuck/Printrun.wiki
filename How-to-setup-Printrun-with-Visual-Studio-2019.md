@@ -17,7 +17,7 @@ Visual Studio 2019 will now recognize the file requirments.txt and ask for creat
    **Attention:** Please check that you select the new environment (v3) as actual Python environment
 
 4. In addition you need to install simplejson, cython, wheel, pyinstaller
-5. Now open VS 2019 Developer command line window or developer shell:
+5. Now open VS 2019 Developer command line window:
 6. Activate your virtual environment:
 
       `v3\Scripts\activate`
