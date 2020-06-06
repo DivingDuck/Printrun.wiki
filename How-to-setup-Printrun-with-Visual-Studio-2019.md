@@ -8,11 +8,11 @@ This instructions is based on file buildinstructions.txt and differ only on part
 
 2. Mark pronterface.py as start element for the project and open it once in editor.
 
-Visual Studio 2019 will now recognize the file requirments.txt and ask for creating a virtual environment. Say yes and follow step 3.
+Visual Studio 2019 will now recognize the file requirments.txt and ask for creating a virtual environment. Say Yes and follow step 3.
 
-3. Create a new virtual environment with name v3 for actual Python 3.7 (64bit) as actual environment. This will take some time.
+3. Create a new virtual environment with name **v3** for actual Python 3.7 (64bit) as actual environment. This will take some time.
 
-   Please update after installation all modules to its actual versions.
+   Please update after installation all modules to its actual versions. There is one module that should not updated to the last version: use pyglet version 1.5.5 instead of latest version 2.0.dev0. Pls. see at the end of this page a listing of module versions that I am using
 
    **Attention:** Please check that you select the new environment (v3) as actual Python environment
 
@@ -38,6 +38,35 @@ Visual Studio 2019 will now recognize the file requirments.txt and ask for creat
 
     `pyinstaller --clean pronterface.spec -y`
 
-After success you will find two additional directories called _\build_ and _\dist_ in your source directory. The executable Pronterface.exe is located in _\dist_
+Once you get the message `INFO: Building EXE from EXE-00.toc completed successfully`you will find two additional directories called _\build_ and _\dist_ in your source directory. The executable Pronterface.exe is located in _\dist_
 
+Package        Version:
 
+altgraph       0.17
+appdirs        1.4.4
+cairocffi      1.1.0
+CairoSVG       2.4.2
+cffi           1.14.0
+cssselect2     0.3.0
+Cython         0.29.19
+defusedxml     0.6.0
+future         0.18.2
+lxml           4.5.1
+numpy          1.18.5
+pefile         2019.4.18
+Pillow         7.1.2
+pip            20.1.1
+psutil         5.7.0
+pycparser      2.20
+pyglet         1.5.5
+pyinstaller    4.0.dev0
+pyreadline     2.1
+pyserial       3.4
+pywin32-ctypes 0.2.0
+setuptools     47.1.1
+simplejson     3.17.0
+six            1.15.0
+tinycss2       1.0.2
+webencodings   0.5.1
+wheel          0.34.2
+wxPython       4.1.0
