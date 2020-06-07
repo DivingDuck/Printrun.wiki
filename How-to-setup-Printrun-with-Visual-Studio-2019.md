@@ -14,7 +14,7 @@ Visual Studio 2019 will now recognize the file requirments.txt and ask for creat
 
    Please update after installation all modules to its actual versions. There is one module that should not updated to the last version: use pyglet version 1.5.5 instead of latest version 2.0.dev0. Pls. see at the end of this page a listing of module versions that I am using
 
-   **Attention:** Please check that you select the new environment (v3) as actual Python environment
+   **Note:** Please check that you select the new environment (v3) as actual Python environment
 
 4. In addition you need to install simplejson, cython, wheel, pyinstaller
 5. Now open VS 2019 Developer command line window:
@@ -22,7 +22,7 @@ Visual Studio 2019 will now recognize the file requirments.txt and ask for creat
 
       `v3\Scripts\activate`
 
-7. **Attention:** pyinstaller version 3.6 will not create a working executable file. You need to change it to actual developer version. This is valid as long as there is no official new release available. Please find a discussion about pyinstaller error for more information here: [https://github.com/pyinstaller/pyinstaller/issues/2137](https://github.com/pyinstaller/pyinstaller/issues/2137)
+7. **Note:** pyinstaller version 3.6 will not create a working executable file. You need to change it to actual developer version. This is valid as long as there is no official new release available. Please find a discussion about pyinstaller error for more information here: [https://github.com/pyinstaller/pyinstaller/issues/2137](https://github.com/pyinstaller/pyinstaller/issues/2137)
 
    **Run in virtual environment (v3):**
 
