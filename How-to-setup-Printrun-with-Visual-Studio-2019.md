@@ -16,7 +16,7 @@ Visual Studio 2019 will now recognize the file requirments.txt and ask for creat
 
    **Note:** Please check that you select the new environment (v3) as actual Python environment
 
-4. In addition you need to install simplejson, cython, wheel, pyinstaller
+4. In addition you need to install simplejson, cython, wheel, pyinstaller +[pypiwin32, polygon3, ] see remark *1
 5. Now open VS 2019 Developer command line window:
 6. Activate your virtual environment:
 
@@ -40,7 +40,12 @@ Visual Studio 2019 will now recognize the file requirments.txt and ask for creat
 
 Once you get the message `INFO: Building EXE from EXE-00.toc completed successfully`you will find two additional directories called _\build_ and _\dist_ in your source directory. The executable Pronterface.exe is located in _\dist_
 
-Package        Version:
+Remarks
+*1 pyinstaller (develop version 4.0.dev0) errors/missing modules
+   - ModuleNotFoundError: No module named 'win32com' --> add pypiwin32
+   - missing module Polygon3: -->add Polygon3
+
+List of all used Python module versions for Windows version
 
 Package        Version
 -------------- ---------
@@ -61,7 +66,7 @@ pip            20.1.1
 Polygon3       3.0.8
 psutil         5.7.0
 pycparser      2.20
-pyglet         1.5.5
+pyglet         1.5.7
 pyinstaller    4.0.dev0
 pypiwin32      223
 pyreadline     2.1
