@@ -1,4 +1,5 @@
-I try to use in general only the latest actual module versions with Python 3.7.8 for other operating systems you need to to consult requirements.txt and check / update actual versions (pip list --outdated)
+I try to use in general only the latest actual module versions with Python 3.7.8.  
+For other operating systems you need to consult requirements.txt and buildinstructions.txt. Check / update to actual module versions (pip list --outdated)
 
 Package       |Version
 --------------|---------
