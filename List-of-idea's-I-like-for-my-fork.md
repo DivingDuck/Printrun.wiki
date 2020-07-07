@@ -8,11 +8,11 @@ This is an open collection of ideas I like for my fork (no guarantee that these 
 * Add control of bed temperature for second bed similar to tool selection
 * ~Make translation working again~ --> done
 * Update obsolete and wrong german translation's --> in progress 50% done for old master file
-* Make language change on the fly possible
-* Save user preference for a language in configuration file
-* Check if I need an additional global setting variable for storing the language code and available translations
+* Make on the fly language change possible
+* Save users language preference in configuration file
+* Check, if I need an additional global setting variable for storing the language code and available translations
 * Make an selectable entry for preferred language in Menu ->Settings ->User interface
-* Create a new translation catalog file for original master and gauges
+* Create a new translation catalog file for original master and my gauges repository
 * Find a solution for automatic update of master pot files when releasing a new update
 * Add a direct fan control similar as for Print flow and Print speed.
 * Find solution for strange behavior of Temperature graph window: It immediately disappear somewhere in background as soon as the mouse pointer loose focus for this window and move over the build plate window
