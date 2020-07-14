@@ -67,7 +67,7 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
 
 ### The following steps need to be done before you can use the batch file script:
 1. Install [Python 3.7.8](https://www.python.org/downloads/release/python-378/)
-2. Install [C-compiler environment][https://wiki.python.org/moin/WindowsCompilers] or [Visual Studio 2019 Community edition](https://visualstudio.microsoft.com/downloads/)
+2. Install [C-compiler environment](https://wiki.python.org/moin/WindowsCompilers) or [Visual Studio 2019 Community edition](https://visualstudio.microsoft.com/downloads/)
 3. Check for latest repository updates from [https://github.com/kliment/Printrun](https://github.com/kliment/Printrun.git) or here
 
 ### Building
