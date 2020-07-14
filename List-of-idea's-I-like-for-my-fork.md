@@ -7,7 +7,7 @@ This is an open collection of ideas I like for my fork (no guarantee that these 
 * ~Add second bed temperature to temperature graph window~ --> done
 * Add control of bed temperature for second bed similar to tool selection
 * ~Make translation working again~ --> done
-* Update obsolete and wrong german translation's --> in progress 80% done for old master file
+* Update obsolete and wrong german translation's --> in progress 100% done for old master file, need first review
 * Make on the fly language change possible
 * Save users language preference in configuration file
 * Check, if I need an additional global setting variable for storing the language code and available translations
