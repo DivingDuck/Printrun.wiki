@@ -1,5 +1,7 @@
 This instruction is for building a Windows 10 version of Printrun.
 
+## Building it step by step manual:
+
 Please download/update to actual [Python release](https://www.python.org/downloads/windows/). Please choose latest Python 3.7.x (64bit). Version 3.8 isn't supported by VS2019 up to now.
 
 This instruction is based on file buildinstructions.txt and differ only on parts that need to be changed for VS2019 (at least for me). Leave me a comment if you have suggestions for better ways doing this.
@@ -45,7 +47,7 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
    - ModuleNotFoundError: No module named 'win32com' --> add pypiwin32
    - missing module Polygon3: -->add Polygon3
 
-**Some hints**
+### Some hints
 
 * 3D view of build plate is missing:
 
@@ -59,3 +61,29 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
    error: command 'C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.26.28801\\bin\\HostX86\\x64\\link.exe' failed with exit status 1104
 
    How to solve: Delete file gcoder_line.cp37-win_amd64.pyd. It will be generate new with python setup.py build_ext --inplace.
+
+
+## Building it automated with script [release_windows.bat]
+
+### The following steps need to be done before you can use the batch file script:
+1. Install [Python 3.7.8](https://www.python.org/downloads/release/python-378/)
+2. Install [C-compiler environment][https://wiki.python.org/moin/WindowsCompilers] or [Visual Studio 2019 Community edition](https://visualstudio.microsoft.com/downloads/)
+3. Check for latest repository updates from [https://github.com/kliment/Printrun](https://github.com/kliment/Printrun.git) or here
+
+### Building
+In the root of the repository you will find a batch script called release_windows.bat. You will find it only in branch Gauge as it is quite new.
+Open in this directory a command line window and call the batch by typing [release_windows.bat] followed by [enter]. The batch will start and do what it need to do. Keep patient while the file is running First time you run this it will take a little bit more time.
+
+What the scrip will do:
+
+1. Clean up previous compilations (directory .\dist)
+2. Check for virtual environment called v3 and generate it, if not available (start from scratch)
+3. Install all needed additional modules via pip
+4. Check for outdated modules that need to be updated and update them
+5. Check if virtual environment needs an update and do it
+6. Check for existing variants of gcoder_line.cp??-win_amd??.pyd and delete them (to prevent errors and incompatibilities)
+7. Compile Pronterface.exe
+8. Copy localization files to .\dist
+9. Go to directory .\dist, list files and ends the activity
+
+
