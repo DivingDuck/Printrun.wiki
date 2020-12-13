@@ -45,9 +45,10 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
 
 **Remarks**
 
-*1 ~pyinstaller (develop version 4.0.dev0) errors/~ missing modules
+*1 Errors/missing modules
    - ModuleNotFoundError: No module named 'win32com' --> add pypiwin32
    - missing module Polygon3: -->add Polygon3
+   - Runtime error with numpy v1.19.4 --> install numpy v1.19.3 (see below for further information)
 
 ### Some hints
 
