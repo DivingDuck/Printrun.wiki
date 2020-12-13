@@ -1,37 +1,56 @@
-I try to use in general only the latest actual module versions with Python 3.7.8.  
+I try to use in general only the latest actual module versions with Python 3.7.9.  
 For other operating systems you need to consult requirements.txt and buildinstructions.txt. Check / update to actual module versions (pip list --outdated)
 
-Package       |Version
---------------|---------
-altgraph      |0.17
-appdirs       |1.4.4
-cairocffi     |1.1.0
-CairoSVG      |2.4.2
-cffi          |1.14.0
-cssselect2    |0.3.0
-Cython        |0.29.20
-defusedxml    |0.6.0
-future        |0.18.2
-lxml          |4.5.1
-numpy         |1.19.0
-pefile        |2019.4.18
-Pillow        |7.2.0
-pip           |20.1.1
-Polygon3      |3.0.8
-psutil        |5.7.0
-pycparser     |2.20
-pyglet        |1.5.7
-pyinstaller   |4.0.dev0
-pypiwin32     |223
-pyreadline    |2.1
-pyserial      |3.4
-pywin32       |228
-pywin32-ctypes|0.2.0
-setuptools    |49.1.0
-simplejson    |3.17.0
-six           |1.15.0
-tinycss2      |1.0.2
-webencodings  |0.5.1
-wheel         |0.34.2
-wxPython      |4.1.0
+
+Package                  |Version
+-------------------------|---------
+altgraph                 |0.17
+appdirs                  |1.4.4
+atomicwrites             |1.4.0
+attrs                    |20.3.0
+cairocffi                |1.2.0
+CairoSVG                 |2.5.0
+cffi                     |1.14.4
+colorama                 |0.4.4
+cssselect2               |0.4.1
+Cython                   |0.29.21
+defusedxml               |0.6.0
+distlib                  |0.3.1
+filelock                 |3.0.12
+future                   |0.18.2
+importlib-metadata       |3.1.1
+iniconfig                |1.1.1
+install                  |1.3.4
+lxml                     |4.6.2
+numpy                    |1.19.3
+packaging                |20.8
+pefile                   |2019.4.18
+Pillow                   |8.0.1
+pip                      |20.3.1
+pluggy                   |0.13.1
+Polygon3                 |3.0.8
+psutil                   |5.7.3
+py                       |1.10.0
+pycparser                |2.20
+pyglet                   |1.5.11
+pyinstaller              |4.1
+pyinstaller-hooks-contrib|2020.10
+pyparsing                 2.4.7
+pypiwin32                 223
+pyreadline                2.1
+pyserial                  3.5
+pytest                    6.2.0
+pywin32                   300
+pywin32-ctypes            0.2.0
+setuptools                51.0.0
+simplejson                3.17.2
+six                       1.15.0
+tinycss2                  1.1.0
+toml                      0.10.2
+virtualenv                20.2.2
+webencodings              0.5.1
+wheel                     0.36.1
+wxPython                  4.1.1
+zipp                      3.4.0
+
 
