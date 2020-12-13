@@ -23,13 +23,15 @@ Visual Studio 2019 will now recognize the file requirments.txt and ask for creat
 
       `v3\Scripts\activate`
 
-7. **Note:** pyinstaller version 3.6 will not create a working executable file. You need to change it to actual developer version. This is valid as long as there is no official new release available. Please find a discussion about pyinstaller error for more information here: [https://github.com/pyinstaller/pyinstaller/issues/2137](https://github.com/pyinstaller/pyinstaller/issues/2137)
+7. ~**Note:** pyinstaller version 3.6 will not create a working executable file. You need to change it to actual developer version. This is valid as long as there is no official new release available. Please find a discussion about pyinstaller error for more information here: [https://github.com/pyinstaller/pyinstaller/issues/2137](https://github.com/pyinstaller/pyinstaller/issues/2137)~
 
-   **Run in virtual environment (v3):**
+   ~**Run in virtual environment (v3):**~
 
-   `pip uninstall pyinstaller`
+   ~`pip uninstall pyinstaller`~
 
-   `pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip`
+   ~`pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip`~
+
+   Solved, use the latest pyinstaller v4.1
 
 8. Building Pronterface.exe
 
@@ -43,7 +45,7 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
 
 **Remarks**
 
-*1 pyinstaller (develop version 4.0.dev0) errors/missing modules
+*1 ~pyinstaller (develop version 4.0.dev0) errors/~ missing modules
    - ModuleNotFoundError: No module named 'win32com' --> add pypiwin32
    - missing module Polygon3: -->add Polygon3
 
@@ -61,6 +63,19 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
    error: command 'C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\Community\\VC\\Tools\\MSVC\\14.26.28801\\bin\\HostX86\\x64\\link.exe' failed with exit status 1104
 
    How to solve: Delete file gcoder_line.cp37-win_amd64.pyd. It will be generate new with python setup.py build_ext --inplace.
+
+* Runtime error compiling Windows 10 x64 executable with numpy 1.19.4:
+
+   numpy v1.19.4 create a python RuntimeError. The current numpy installation fails to pass a sanity check due to a bug in the windows runtime. Please find a discussion about this issue for more information:
+   https://tinyurl.com/y3dm3h86
+
+   Temporary workaround is to install 1.19.3 instead.
+
+   `pip uninstall numpy`
+
+   `pip install numpy==1.19.3`
+
+   --> ToDo: Need to be checked in 2021 January again
 
 
 ## Building it automated with script [release_windows.bat]
