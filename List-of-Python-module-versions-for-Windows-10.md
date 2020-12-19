@@ -42,4 +42,4 @@ wheel                     |0.36.2
 wxPython                  |4.1.1
 zipp                      |3.4.0
 
-
+(Works as well for latest RC7 from Kliment)
