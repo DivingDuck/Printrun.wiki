@@ -88,8 +88,8 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
 3. Check for latest repository updates from [https://github.com/kliment/Printrun](https://github.com/kliment/Printrun.git) or here
 
 ### Building
-In the root of the repository you will find a batch script called release_windows.bat. You will find it only in branch Gauge as it is quite new.
-Open in this directory a command line window and call the batch by typing [release_windows.bat] followed by [enter]. The batch will start and do what it need to do. Keep patient while the file is running First time you run this it will take a little bit more time.
+In the root of the repository you will find a batch script called release_windows_new.bat. You will find it only in branch Gauge as it is quite new.
+Open in this directory a command line window and call the batch by typing [release_windows_new.bat] followed by [enter]. The batch will start and do what it need to do. Keep patient while the file is running First time you run this it will take a little bit more time.
 
 What the scrip will do:
 
