@@ -48,7 +48,7 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
 *1 Errors/missing modules
    - ModuleNotFoundError: No module named 'win32com' --> add pypiwin32
    - missing module Polygon3: -->add Polygon3
-   - Runtime error with numpy v1.19.4 --> install numpy v1.19.3 (see below for further information)
+   - Runtime error with numpy v1.19.4 --> install numpy v1.19.5 (see below for further information)
 
 ### Some hints
 
@@ -67,16 +67,17 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
 
 * Runtime error compiling Windows 10 x64 executable with numpy 1.19.4:
 
-   numpy v1.19.4 create a python RuntimeError. The current numpy installation fails to pass a sanity check due to a bug in the windows runtime. Please find a discussion about this issue for more information:
-   https://tinyurl.com/y3dm3h86
+   ~numpy v1.19.4 create a python RuntimeError. The current numpy installation fails to pass a sanity check due to a bug in the windows runtime. Please find a discussion about this issue for more information:~
+   ~https://tinyurl.com/y3dm3h86~
 
-   Temporary workaround is to install 1.19.3 instead.
+   ~Temporary workaround is to install 1.19.3 instead.~
 
-   `pip uninstall numpy`
+   ~`pip uninstall numpy`~
 
-   `pip install numpy==1.19.3`
+   ~`pip install numpy==1.19.3`~
 
-   --> ToDo: Need to be checked in 2021 January again
+   ~--> ToDo: Need to be checked in 2021 January again~
+   --> Solved. Install new version numpy 1.19.5 instead.
 
 
 ## Building it automated with script [release_windows.bat]
