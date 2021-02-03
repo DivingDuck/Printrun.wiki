@@ -58,6 +58,11 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
 
    `python setup.py build_ext --inplace`
 
+* Projector crash with code error
+
+  Up to now this can be solved only by running Pronterface from code. In addition you need to install an additional Windows runtime environment library called GTK3. You can find an actual version here: https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer/releases
+Choose the actual GTK3 runtime.
+
 * Error after python setup.py build_ext --inplace:
 
    LINK : fatal error LNK1104: Can't open file "C:\ ... \Printrun\printrun\gcoder_line.cp37-win_amd64.pyd".
