@@ -87,6 +87,23 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
    ~--> ToDo: Need to be checked in 2021 January again~
    --> Solved. Install new version numpy 1.19.5 instead.
 
+* Failed to execute script pronterface (Release Candidate 2.00RC7 and 2.00RC7)
+
+  This error was first noticed with Windows version of Printrun 2.00 RC7/8 and the change to wxPython 4.1.x.
+Further information can be found here: https://discuss.wxpython.org/t/wxpython4-1-1-python3-8-locale-wxassertionerror/35168.
+The work around is using the latest development version of wxPython. This is implemented in release_windows.bat (branch Test). 
+Users running Python >=3.9 should change the statement for minimal wxPython version to >=4.1.0 in requirements.txt too, so that release_windows.bat is able to install and update all dependencies correctly. Tested successful with wxPython-4.1.2a1.dev5165+64e5d863.
+
+  Since Dec.2021 there are two new development versions of wxPython. The latest one had dropped support for 32bit versions and in addition support for Python 3.6 was dropped too. Latest working version for those is wxPython-4.1.2a1.dev5226+a843ed14
+Further information: https://github.com/wxWidgets/Phoenix/commit/d3bdb14365ca754e83732cccd04e94a2ded5029f 
+ ('Add new macos workers, * Drop 3.6 and most 3.7 builders, * Drop all win32 builders, at least for now, * Add some Py3.10 builders')
+Starting with wxPython-4.1.2a1.dev5259+d3bdb143 there is only support for x64 for python 3.7 to 3.9 (+3.10 as first development version)
+An updated release_windows.bat and github workflow files (buildpackage-win (2).yml, pypi-win.yml) can be found in my branch Test. This is not included in my branch Master.
+
+* Support for Projector in windows Version of Printrun
+
+  this is included in branch Test and Master. For further information see https://github.com/kliment/Printrun/pull/1169 and https://github.com/DivingDuck/PrintrunGTK3
+
 
 ## Building it automated with script [release_windows.bat]
 
