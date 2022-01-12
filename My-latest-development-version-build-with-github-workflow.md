@@ -1,5 +1,7 @@
 ### Branch Test (18.Dec.2021):
 
+ RC8+latest changes from kliment repository+my changes (see below)
+
 Changes to original Project from Kliment:
 
 Some clean-up's of depreciated workarounds and add library pycairo for running projector from source only.
