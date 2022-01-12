@@ -1,4 +1,28 @@
 ### Branch Test (18.Dec.2021):
 
+Changes to original Project from Kliment:
 
+Some clean-up's of depreciated workarounds and add library pycairo for running projector from source only.
+Add missing library pycairo, simplejson and polygon3 to buildpackage-win.yml and buildpackage-win (2).yml 
+
+Add GTK3(x32 and x64) bundle for windows users as submodule https://github.com/DivingDuck/PrintrunGTK3 to the project (needed for projector).
+
+Corrections due to incompatibility with Python >3.7 and actual wx in projector.py:
+> Replacing time.clock() with time.perf_counter() --> Deprecated since Python 3.3 and deleted in Python 3.8
+> Replacing wx.FutureCall with wx.CallLater --> wxPyDeprecationWarning
+
+release_windows.bat: change to latest wxpython developer version
+Add an additional github windows workflow "buildpackage-win (2).yml" for Test branch
+
+Change requirements.txt from wxPython (== 4.1.0) to wxPython (>= 4.1.1) to prevent a compiler error / crash as wxPython 4.1.1 seems to be the minimum version
+
+Windows workflow now supports all Python versions from 3.6 to 3.9:
+wxpython version 4.1.2a1.dev5226+a843ed14 is latest version with support for py3.6 (x86/x64), py3.7(x86), py3.8(x86), py3.9(x86).
+
+
+
+Source code
+https://github.com/DivingDuck/Printrun/tree/test
+
+Pre-Releases:
 https://github.com/DivingDuck/Printrun/actions/runs/1596952500
