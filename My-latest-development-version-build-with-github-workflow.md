@@ -1,4 +1,4 @@
-### Branch Test (18.Dec.2021):
+### Branch Test (23.Feb. 2021):
 
  RC8+latest changes from kliment repository+my changes (see below)
 
@@ -13,7 +13,10 @@ Corrections due to incompatibility with Python >3.7 and actual wx in projector.p
 > Replacing time.clock() with time.perf_counter() --> Deprecated since Python 3.3 and deleted in Python 3.8
 > Replacing wx.FutureCall with wx.CallLater --> wxPyDeprecationWarning
 
-release_windows.bat: change to latest wxpython developer version
+release_windows.bat: change to latest wxpython developer version, 
+> add --use-deprecated=html5lib for wxpython snapshot builds. See: https://github.com/wxWidgets/Phoenix/issues/2102 
+> Valid till wxpython change the hmtl page for snapshot builds or pip version 22.x will stop the usage of deprecated html5lib.
+
 Add an additional github windows workflow "buildpackage-win (2).yml" for Test branch
 
 Change requirements.txt from wxPython (== 4.1.0) to wxPython (>= 4.1.1) to prevent a compiler error / crash as wxPython 4.1.1 seems to be the minimum version
@@ -22,9 +25,9 @@ Windows workflow now supports all Python versions from 3.6 to 3.9:
 wxpython version 4.1.2a1.dev5226+a843ed14 is latest version with support for py3.6 (x86/x64), py3.7(x86), py3.8(x86), py3.9(x86).
 
 
-
 Source code
 https://github.com/DivingDuck/Printrun/tree/test
 
 Pre-Releases:
-https://github.com/DivingDuck/Printrun/actions/runs/1596952500
+https://github.com/DivingDuck/Printrun/actions/runs/1889416830
+
