@@ -1,4 +1,4 @@
-### Branch Test (23.Feb. 2021):
+### Branch Test (23. Feb. 2022):
 
  RC8+latest changes from kliment repository+my changes (see below)
 
@@ -29,10 +29,10 @@ Source code
 https://github.com/DivingDuck/Printrun/tree/test
 
 Pre-Releases:
-https://github.com/DivingDuck/Printrun/actions/runs/1889416830
+https://github.com/DivingDuck/Printrun/actions/runs/1889416830 (23. Feb. 2022)
 
-17.03.2022 Include updates of latest changes from kliment, remove support for Python 3.6, 
+2022-03-17 Include updates of latest changes from kliment, remove support for Python 3.6, 
            x86 support only for py3.8, py3.9 available (snapshot build wxpython version 4.1.2a1.dev5226+a843ed14)
 
-https://github.com/DivingDuck/Printrun/actions/runs/1999495677
+https://github.com/DivingDuck/Printrun/actions/runs/1999495677 (17. March 2022)
 
