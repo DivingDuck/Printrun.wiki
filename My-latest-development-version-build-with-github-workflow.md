@@ -31,3 +31,8 @@ https://github.com/DivingDuck/Printrun/tree/test
 Pre-Releases:
 https://github.com/DivingDuck/Printrun/actions/runs/1889416830
 
+17.03.2022 Include updates of latest changes from kliment, remove support for Python 3.6, 
+           x86 support only for py3.8, py3.9 available (snapshot build wxpython version 4.1.2a1.dev5226+a843ed14)
+
+https://github.com/DivingDuck/Printrun/actions/runs/1999495677
+
