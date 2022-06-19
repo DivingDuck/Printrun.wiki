@@ -41,3 +41,7 @@ https://github.com/DivingDuck/Printrun/actions/runs/1999495677 (17. March 2022)
 Include updates of latest changes from kliment/volconst. In addition an correction for Gcode view, Issue #1252: Don't process slider values till self.model exist. In addition adding logging.info in case a user try to move the slider. Starting with this version I drop x86 support as there are no longer wxPython developer libraries for x86 available. (snapshot build wxPython version 4.1.2a1.dev5355+6a5e93d0)
 
 https://github.com/DivingDuck/Printrun/actions/runs/2345584765 (18. May 2022) Scroll to bottom and choose one of the three artifacts
+
+2022-06-20
+Deactivate automated x86 builds in Actions. Update for release_windows.bat
+https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022) 
