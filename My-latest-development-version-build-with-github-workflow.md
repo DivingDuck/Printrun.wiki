@@ -25,10 +25,10 @@ Windows workflow now supports all Python versions from 3.6 to 3.9:
 wxpython version 4.1.2a1.dev5226+a843ed14 is latest version with support for py3.6 (x86/x64), py3.7(x86), py3.8(x86), py3.9(x86).
 
 
-Source code
+**Source code**
 https://github.com/DivingDuck/Printrun/tree/test
 
-Pre-Releases:
+**Pre-Releases:**
 
 https://github.com/DivingDuck/Printrun/actions/runs/1889416830 (23. Feb. 2022)
 
@@ -38,10 +38,11 @@ Include updates of latest changes from kliment, remove support for Python 3.6, x
 https://github.com/DivingDuck/Printrun/actions/runs/1999495677 (17. March 2022)
 
 2022-05-18 
-Include updates of latest changes from kliment/volconst. In addition an correction for Gcode view, Issue #1252: Don't process slider values till self.model exist. In addition adding logging.info in case a user try to move the slider. Starting with this version I drop x86 support as there are no longer wxPython developer libraries for x86 available. (snapshot build wxPython version 4.1.2a1.dev5355+6a5e93d0)
+Include updates of latest changes from kliment/volconst. In addition a correction for Gcode view, Issue #1252: Don't process slider values till self.model exist. In addition adding logging.info in case a user try to move the slider. Starting with this version I drop x86 support as there are no longer wxPython developer libraries for x86 available. (snapshot build wxPython version 4.1.2a1.dev5355+6a5e93d0)
 
 https://github.com/DivingDuck/Printrun/actions/runs/2345584765 (18. May 2022) Scroll to bottom and choose one of the three artifacts
 
 2022-06-20
 Deactivate automated x86 builds in Actions. Update for release_windows.bat
+
 https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022) 
