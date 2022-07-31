@@ -100,9 +100,14 @@ Further information: https://github.com/wxWidgets/Phoenix/commit/d3bdb14365ca754
 Starting with wxPython-4.1.2a1.dev5259+d3bdb143 there is only support for x64 for python 3.7 to 3.9 (+3.10 as first development version)
 An updated release_windows.bat and github workflow files (buildpackage-win (2).yml, pypi-win.yml) can be found in my branch Test. This is not included in my branch Master.
 
+* UnicodeDecodeError: 'utf8' codec can't decode byte 0xe8 in position 39: invalid continuation byte or similar.
+this can happen if you switch between 1.x and 2.x versions. File printrunconf.ini seems to be corrupt. Close Pronterface, make a backup of this file and delete it. With starting Pronterface the config file will be created new. For windows you will have two places for the config file. One is in the root of your user directory like "c:\users\YOUR_USER_NAME" and the second is at "c:\Users\YOUR_USER_NAME\AppData\Local\Printrun\". Delete the the file printrunconf.ini as well.
+
 * Support for Projector in windows Version of Printrun
 
   this is included in branch Test and Master. For further information see https://github.com/kliment/Printrun/pull/1169 and https://github.com/DivingDuck/PrintrunGTK3
+
+ 
 
 
 ## Building it automated with script [release_windows.bat]
