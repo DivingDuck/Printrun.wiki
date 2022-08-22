@@ -46,3 +46,14 @@ https://github.com/DivingDuck/Printrun/actions/runs/2345584765 (18. May 2022) Sc
 Deactivate automated x86 builds in Actions. Update for release_windows.bat
 
 https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022) 
+
+2022-08-22
+First automated build for Python 3.10. I update the workflow for windows buildpackage-win (2).yml, release_windows.bat and requirements.txt.
+In addition there was an compiler error in projectlayer.py where the two functions DrawBitmap and callLater expect integer values instead of an float value for offsets and time.
+I put these changes in a new branch called testPython3.10. Plan is to transfer the changes to the branch test later after some tests and then delete this branch.
+Supported Python versions are 3.7, 3.8, 3.9 and 3.10. Only 64 bit versions. 32 bit is not longer supported. You can find the actual builds here (they are all based on the same code but build with different Python versions):
+
+https://github.com/DivingDuck/Printrun/actions/runs/2905413578
+
+
+
