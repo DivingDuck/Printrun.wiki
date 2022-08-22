@@ -47,6 +47,7 @@ Deactivate automated x86 builds in Actions. Update for release_windows.bat
 
 https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022) 
 
+###Branch TestPython3.10 (22. August 2022):
 2022-08-22
 First automated build for Python 3.10. I update the workflow for windows buildpackage-win (2).yml, release_windows.bat and requirements.txt.
 In addition there was an compiler error in projectlayer.py where the two functions DrawBitmap and callLater expect integer values instead of an float value for offsets and time.
