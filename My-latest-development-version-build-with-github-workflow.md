@@ -30,12 +30,12 @@ https://github.com/DivingDuck/Printrun/tree/test
 
 **Pre-Releases:**
 
-https://github.com/DivingDuck/Printrun/actions/runs/1889416830 (23. Feb. 2022)
+~~https://github.com/DivingDuck/Printrun/actions/runs/1889416830 (23. Feb. 2022)~~
 
 2022-03-17 
 Include updates of latest changes from kliment, remove support for Python 3.6, x86 support only for py3.8, py3.9 available (snapshot build wxPython version 4.1.2a1.dev5226+a843ed14)
 
-https://github.com/DivingDuck/Printrun/actions/runs/1999495677 (17. March 2022)
+~~https://github.com/DivingDuck/Printrun/actions/runs/1999495677 (17. March 2022)~~
 
 2022-05-18 
 Include updates of latest changes from kliment/volconst. In addition a correction for Gcode view, Issue #1252: Don't process slider values till self.model exist. In addition adding logging.info in case a user try to move the slider (https://github.com/kliment/Printrun/commit/4a4f449aaaa24b09c2c854ed740004e253619a6b). Starting with this version I drop x86 support as there are no longer wxPython developer libraries for x86 available. (snapshot build wxPython version 4.1.2a1.dev5355+6a5e93d0)
@@ -45,7 +45,12 @@ https://github.com/DivingDuck/Printrun/actions/runs/2345584765 (18. May 2022) Sc
 2022-06-20
 Deactivate automated x86 builds in Actions. Update for release_windows.bat
 
-https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022) 
+https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022)
+
+2022-09-11
+Latest update from Kliment [Look in imagefile and pixmap paths as created by pip (#1285) ](https://github.com/kliment/Printrun/commit/e60a93fd6c0216d57f5dc0a78118e89e9fda2d9a)
+
+https://github.com/DivingDuck/Printrun/actions/runs/3033345862
 
 
 
@@ -64,6 +69,11 @@ In addition there was an compiler error in projectlayer.py where the two functio
 Supported Python versions are 3.7, 3.8, 3.9 and 3.10. Only 64 bit versions. 32 bit is not longer supported. You can find the actual builds here (they are all based on the same code but build with different Python versions):
 
 https://github.com/DivingDuck/Printrun/actions/runs/2905413578
+
+2022-09-11
+Latest update from Kliment [Look in imagefile and pixmap paths as created by pip (#1285) ](https://github.com/kliment/Printrun/commit/e60a93fd6c0216d57f5dc0a78118e89e9fda2d9a)
+
+https://github.com/DivingDuck/Printrun/actions/runs/3033384783
 
 
 
