@@ -75,5 +75,5 @@ Latest update from Kliment [Look in imagefile and pixmap paths as created by pip
 
 https://github.com/DivingDuck/Printrun/actions/runs/3033384783
 
-Scroll to bottom and choose one of the three artifacts
+Scroll to bottom and choose one of the artifacts. 
 
