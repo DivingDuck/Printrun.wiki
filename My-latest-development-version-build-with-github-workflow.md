@@ -40,12 +40,12 @@ Include updates of latest changes from kliment, remove support for Python 3.6, x
 2022-05-18 
 Include updates of latest changes from kliment/volconst. In addition a correction for Gcode view, Issue #1252: Don't process slider values till self.model exist. In addition adding logging.info in case a user try to move the slider (https://github.com/kliment/Printrun/commit/4a4f449aaaa24b09c2c854ed740004e253619a6b). Starting with this version I drop x86 support as there are no longer wxPython developer libraries for x86 available. (snapshot build wxPython version 4.1.2a1.dev5355+6a5e93d0)
 
-https://github.com/DivingDuck/Printrun/actions/runs/2345584765 (18. May 2022) Scroll to bottom and choose one of the three artifacts
+~~https://github.com/DivingDuck/Printrun/actions/runs/2345584765 (18. May 2022)~~
 
 2022-06-20
 Deactivate automated x86 builds in Actions. Update for release_windows.bat
 
-https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022)
+~~https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022)~~
 
 2022-09-11
 Latest update from Kliment [Look in imagefile and pixmap paths as created by pip (#1285) ](https://github.com/kliment/Printrun/commit/e60a93fd6c0216d57f5dc0a78118e89e9fda2d9a)
@@ -75,5 +75,5 @@ Latest update from Kliment [Look in imagefile and pixmap paths as created by pip
 
 https://github.com/DivingDuck/Printrun/actions/runs/3033384783
 
-
+Scroll to bottom and choose one of the three artifacts
 
