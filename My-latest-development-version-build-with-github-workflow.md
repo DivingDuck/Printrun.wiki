@@ -50,7 +50,7 @@ Deactivate automated x86 builds in Actions. Update for release_windows.bat
 2022-09-11
 Latest update from Kliment [Look in imagefile and pixmap paths as created by pip (#1285) ](https://github.com/kliment/Printrun/commit/e60a93fd6c0216d57f5dc0a78118e89e9fda2d9a)
 
-https://github.com/DivingDuck/Printrun/actions/runs/3033345862
+~~https://github.com/DivingDuck/Printrun/actions/runs/3033345862~~
 
 
 
@@ -68,12 +68,23 @@ In addition there was an compiler error in projectlayer.py where the two functio
 
 Supported Python versions are 3.7, 3.8, 3.9 and 3.10. Only 64 bit versions. 32 bit is not longer supported. You can find the actual builds here (they are all based on the same code but build with different Python versions):
 
-https://github.com/DivingDuck/Printrun/actions/runs/2905413578
+~~https://github.com/DivingDuck/Printrun/actions/runs/2905413578~~
 
 2022-09-11
 Latest update from Kliment [Look in imagefile and pixmap paths as created by pip (#1285) ](https://github.com/kliment/Printrun/commit/e60a93fd6c0216d57f5dc0a78118e89e9fda2d9a)
 
-https://github.com/DivingDuck/Printrun/actions/runs/3033384783
+~~https://github.com/DivingDuck/Printrun/actions/runs/3033384783~~
 
-Scroll to bottom and choose one of the artifacts. 
+Scroll to bottom and choose one of the artifacts.
 
+**2022-12-21**
+Correction for xwPython. wxPython 4.2 is released for quite some time now. I removed the development version of wxPython in release_windows.bat, requirements.txt and github action workflow for windows ([buildpackage-win (2).yml](https://github.com/DivingDuck/Printrun/blob/testPython3.10/.github/workflows/buildpackage-win%20(2).yml)) and add Python 3.10 which work fine for Windows 10. 
+
+There seems to be a problem for the mac version that is not fixed for now.
+
+Correction for pyglet. The new version 2.0 is not compatible with version 1.x. See issue [1291](https://github.com/kliment/Printrun/issues/1291).
+Modification for requirements.txt and release_windows.bat
+
+https://github.com/DivingDuck/Printrun/actions/runs/3748727767
+
+Scroll to bottom and choose one of the artifacts.
