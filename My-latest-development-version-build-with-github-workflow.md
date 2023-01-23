@@ -1,4 +1,4 @@
-### Branch Test and testPython3.10 (actual version 21. December 2022):
+### Branch Test (is outdated pls. use branch testPython3.10):
 
  RC8+latest changes from kliment repository+my changes (see below)
 
@@ -93,7 +93,7 @@ There seems to be a problem for the mac version that is not fixed for now.
 Correction for pyglet. The new version 2.0 is not compatible with version 1.x. See issue [1291](https://github.com/kliment/Printrun/issues/1291).
 Modification for requirements.txt and release_windows.bat
 
-https://github.com/DivingDuck/Printrun/actions/runs/3748727767
+**https://github.com/DivingDuck/Printrun/actions/runs/3748727767**
 
 Scroll to bottom and choose one of the artifacts.
 
