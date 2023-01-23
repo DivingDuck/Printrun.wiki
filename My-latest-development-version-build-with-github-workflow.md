@@ -1,4 +1,4 @@
-### Branch Test (18. May 2022):
+### Branch Test and testPython3.10 (actual version 21. December 2022):
 
  RC8+latest changes from kliment repository+my changes (see below)
 
@@ -8,6 +8,9 @@ Some clean-up's of depreciated workarounds and add library pycairo for running p
 Add missing library pycairo, simplejson and polygon3 to buildpackage-win.yml and buildpackage-win (2).yml 
 
 Add GTK3(x32 and x64) bundle for windows users as submodule https://github.com/DivingDuck/PrintrunGTK3 to the project (needed for projector).
+> `git submodule add https://github.com/DivingDuck/PrintrunGTK3`
+
+> `git submodule update --init --recursive`
 
 Corrections due to incompatibility with Python >3.7 and actual wx in projector.py:
 > Replacing time.clock() with time.perf_counter() --> Deprecated since Python 3.3 and deleted in Python 3.8
@@ -32,37 +35,42 @@ https://github.com/DivingDuck/Printrun/tree/test
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/1889416830 (23. Feb. 2022)~~
 
-2022-03-17 
+**2022-03-17**
 Include updates of latest changes from kliment, remove support for Python 3.6, x86 support only for py3.8, py3.9 available (snapshot build wxPython version 4.1.2a1.dev5226+a843ed14)
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/1999495677 (17. March 2022)~~
 
-2022-05-18 
+**2022-05-18**
 Include updates of latest changes from kliment/volconst. In addition a correction for Gcode view, Issue #1252: Don't process slider values till self.model exist. In addition adding logging.info in case a user try to move the slider (https://github.com/kliment/Printrun/commit/4a4f449aaaa24b09c2c854ed740004e253619a6b). Starting with this version I drop x86 support as there are no longer wxPython developer libraries for x86 available. (snapshot build wxPython version 4.1.2a1.dev5355+6a5e93d0)
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/2345584765 (18. May 2022)~~
 
-2022-06-20
+**2022-06-20**
 Deactivate automated x86 builds in Actions. Update for release_windows.bat
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/2525453711 (20. June 2022)~~
 
-2022-09-11
+**2022-09-11**
 Latest update from Kliment [Look in imagefile and pixmap paths as created by pip (#1285) ](https://github.com/kliment/Printrun/commit/e60a93fd6c0216d57f5dc0a78118e89e9fda2d9a)
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/3033345862~~
 
 
 
-### Branch TestPython3.10 (22. August 2022):
+### Branch TestPython3.10 (21. December 2022):
 This branch is based on branch test. Plan is to transfer the changes to the branch test later after some tests and then delete this branch.
 
 **Source code**
 https://github.com/DivingDuck/Printrun/tree/testPython3.10
+In addition add sub module PrintrunGTK3 via:
+
+> `git submodule add https://github.com/DivingDuck/PrintrunGTK3`
+
+> `git submodule update --init --recursive`
 
 **Pre-Releases:**
 
-2022-08-22
+**2022-08-22**
 First automated build for Python 3.10. I update the workflow for windows buildpackage-win (2).yml, release_windows.bat and requirements.txt.
 In addition there was an compiler error in projectlayer.py where the two functions DrawBitmap and callLater expect integer values instead of an float value for offsets and time.
 
@@ -70,7 +78,7 @@ Supported Python versions are 3.7, 3.8, 3.9 and 3.10. Only 64 bit versions. 32 b
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/2905413578~~
 
-2022-09-11
+**2022-09-11**
 Latest update from Kliment [Look in imagefile and pixmap paths as created by pip (#1285) ](https://github.com/kliment/Printrun/commit/e60a93fd6c0216d57f5dc0a78118e89e9fda2d9a)
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/3033384783~~
@@ -88,3 +96,9 @@ Modification for requirements.txt and release_windows.bat
 https://github.com/DivingDuck/Printrun/actions/runs/3748727767
 
 Scroll to bottom and choose one of the artifacts.
+
+**Attention:**
+ 
+In case you get the error `--- Logging error ---`: The workaround is to set the logging path manually to an exiting location. See issue: https://github.com/kliment/Printrun/issues/1295
+
+![LogPath](https://user-images.githubusercontent.com/8143022/214117942-aaf9c994-f3e9-4a3f-b8a5-34b8ea6b692b.PNG)
