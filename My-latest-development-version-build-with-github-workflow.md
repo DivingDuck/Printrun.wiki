@@ -93,7 +93,19 @@ There seems to be a problem for the mac version that is not fixed for now.
 Correction for pyglet. The new version 2.0 is not compatible with version 1.x. See issue [1291](https://github.com/kliment/Printrun/issues/1291).
 Modification for requirements.txt and release_windows.bat
 
-**https://github.com/DivingDuck/Printrun/actions/runs/3748727767**
+~~https://github.com/DivingDuck/Printrun/actions/runs/3748727767~~
+
+**2023-01-30**
+Add latest updates from Kliment. In addition I need to downgrade the latest cairosvg version to < 2.6.0 because of a locale error when running the projector feature. wxPython 4.2.0 will be the minimum version from now on. Change in requirements.txt:
+wxPython >= 4.2.0, 
+cairosvg >= 1.0.9, < 2.6.0
+
+Change in workflow buildpackage-mac: 
+change Python version from 3.8. to 3.10
+
+Updated release_windows.bat for cairosvg workaround.
+
+**https://github.com/DivingDuck/Printrun/actions/runs/4048241686**
 
 Scroll to bottom and choose one of the artifacts.
 
