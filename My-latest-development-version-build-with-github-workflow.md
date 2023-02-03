@@ -1,5 +1,6 @@
 ### Branch Test (is outdated pls. use branch testPython3.10):
 
+<details>
  RC8+latest changes from kliment repository+my changes (see below)
 
 Changes to original Project from Kliment:
@@ -55,11 +56,13 @@ Latest update from Kliment [Look in imagefile and pixmap paths as created by pip
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/3033345862~~
 
+</details>
 
 
-### Branch TestPython3.10 (21. December 2022):
+### Branch TestPython3.10 (is outdated pls. use branch master):
 This branch is based on branch test. Plan is to transfer the changes to the branch test later after some tests and then delete this branch.
 
+<details>
 **Source code**
 https://github.com/DivingDuck/Printrun/tree/testPython3.10
 In addition add sub module PrintrunGTK3 via:
@@ -105,7 +108,28 @@ change Python version from 3.8. to 3.10
 
 Updated release_windows.bat for cairosvg workaround.
 
-**https://github.com/DivingDuck/Printrun/actions/runs/4048241686**
+~~https://github.com/DivingDuck/Printrun/actions/runs/4048241686~~
+
+Scroll to bottom and choose one of the artifacts.
+
+</details>
+
+### Branch master
+
+**2023-02-03**
+Branch master is now updated with all changes from branch Test and testPython3.10. In addition all updates from here are now integrated in the [original repository from Kliment](https://github.com/kliment/Printrun) and updated with the latest additional changes from there.
+
+**Source code**
+https://github.com/DivingDuck/Printrun/tree/master
+In addition update submodule PrintrunGTK3 via:
+
+> `git submodule update --init --recursive`
+
+(See updated [Windows install instructions](https://github.com/DivingDuck/Printrun/tree/master#windows-1))
+
+**Pre-Releases:**
+
+**https://github.com/DivingDuck/Printrun/actions/runs/4082620553**
 
 Scroll to bottom and choose one of the artifacts.
 
