@@ -132,10 +132,17 @@ In addition update submodule PrintrunGTK3 via:
 
 **https://github.com/DivingDuck/Printrun/actions/runs/4082620553**
 
-Scroll to bottom and choose one of the artifacts.
+**2023-02-12**
+Updated translation templates, German translation and solve issue #1295 and #1300 (Logging error):
 
-**Attention:**
- 
+<details>
 In case you get the error `--- Logging error ---`: The workaround is to set the logging path manually to an exiting location. See issue: https://github.com/kliment/Printrun/issues/1295
 
 ![LogPath](https://user-images.githubusercontent.com/8143022/214117942-aaf9c994-f3e9-4a3f-b8a5-34b8ea6b692b.PNG)
+</details>
+
+Changes are merged into original repository from Kliment.
+
+**https://github.com/DivingDuck/Printrun/actions/runs/4157051559**
+
+Scroll to bottom and choose one of the artifacts.
