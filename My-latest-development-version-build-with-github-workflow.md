@@ -130,7 +130,7 @@ In addition update submodule PrintrunGTK3 via:
 
 **Pre-Releases:**
 
-**https://github.com/DivingDuck/Printrun/actions/runs/4082620553**
+https://github.com/DivingDuck/Printrun/actions/runs/4082620553
 
 **2023-02-12**
 Updated translation templates, German translation and solve issue #1295 and #1300 (Logging error):
