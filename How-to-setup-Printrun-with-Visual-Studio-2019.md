@@ -85,20 +85,24 @@ Once you get the message `INFO: Building EXE from EXE-00.toc completed successfu
    ~`pip install numpy==1.19.3`~
 
    ~--> ToDo: Need to be checked in 2021 January again~
+
    --> Solved. Install new version numpy 1.19.5 instead.
 
-* Failed to execute script pronterface (Release Candidate 2.00RC7 and 2.00RC7)
+* Failed to execute script pronterface (Release Candidate 2.00RC7, 2.00RC7 and 2.00RC8)
 
-  This error was first noticed with Windows version of Printrun 2.00 RC7/8 and the change to wxPython 4.1.x.
-Further information can be found here: https://discuss.wxpython.org/t/wxpython4-1-1-python3-8-locale-wxassertionerror/35168.
-The work around is using the latest development version of wxPython. This is implemented in release_windows.bat (branch Test). 
-Users running Python >=3.9 should change the statement for minimal wxPython version to >=4.1.0 in requirements.txt too, so that release_windows.bat is able to install and update all dependencies correctly. Tested successful with wxPython-4.1.2a1.dev5165+64e5d863.
+  ~This error was first noticed with Windows version of Printrun 2.00 RC7/8 and the change to wxPython 4.1.x.~
+~Further information can be found here: https://discuss.wxpython.org/t/wxpython4-1-1-python3-8-locale-wxassertionerror/35168.~
+~The work around is using the latest development version of wxPython. This is implemented in release_windows.bat (branch Test).~ 
+~Users running Python >=3.9 should change the statement for minimal wxPython version to >=4.1.0 in requirements.txt too, so that~ ~release_windows.bat is able to install and update all dependencies correctly. Tested successful with wxPython-4.1.2a1.dev5165+64e5d863.~
 
-  Since Dec.2021 there are two new development versions of wxPython. The latest one had dropped support for 32bit versions and in addition support for Python 3.6 was dropped too. Latest working version for those is wxPython-4.1.2a1.dev5226+a843ed14
-Further information: https://github.com/wxWidgets/Phoenix/commit/d3bdb14365ca754e83732cccd04e94a2ded5029f 
- ('Add new macos workers, * Drop 3.6 and most 3.7 builders, * Drop all win32 builders, at least for now, * Add some Py3.10 builders')
-Starting with wxPython-4.1.2a1.dev5259+d3bdb143 there is only support for x64 for python 3.7 to 3.9 (+3.10 as first development version)
-An updated release_windows.bat and github workflow files (buildpackage-win (2).yml, pypi-win.yml) can be found in my branch Test. This is not included in my branch Master.
+  ~Since Dec.2021 there are two new development versions of wxPython. The latest one had dropped support for 32bit versions and in addition~ ~support for Python 3.6 was dropped too. Latest working version for those is wxPython-4.1.2a1.dev5226+a843ed14~
+~Further information: https://github.com/wxWidgets/Phoenix/commit/d3bdb14365ca754e83732cccd04e94a2ded5029f~
+ ~('Add new macros workers, * Drop 3.6 and most 3.7 builders, * Drop all win32 builders, at least for now, * Add some Py3.10 builders')~
+~Starting with wxPython-4.1.2a1.dev5259+d3bdb143 there is only support for x64 for python 3.7 to 3.9 (+3.10 as first development version)~
+~An updated release_windows.bat and github workflow files (buildpackage-win (2).yml, pypi-win.yml) can be found in my branch Test. This is not~ ~included in my branch Master.~
+
+--> solved since wxPython 4.2.0 is officially released. Support for Python 3.6 and all 32-bit windows versions has been discontinued.
+
 
 * UnicodeDecodeError: 'utf8' codec can't decode byte 0xe8 in position 39: invalid continuation byte or similar.
 this can happen if you switch between 1.x and 2.x versions. File printrunconf.ini seems to be corrupt. Close Pronterface, make a backup of this file and delete it. With starting Pronterface the config file will be created new. For windows you will have two places for the config file. One is in the root of your user directory like "c:\users\YOUR_USER_NAME" and the second is at "c:\Users\YOUR_USER_NAME\AppData\Local\Printrun\". Delete the the file printrunconf.ini as well.
@@ -113,12 +117,12 @@ this can happen if you switch between 1.x and 2.x versions. File printrunconf.in
 ## Building it automated with script [release_windows.bat]
 
 ### The following steps need to be done before you can use the batch file script:
-1. Install [Python 3.7.9](https://www.python.org/downloads/release/python-379/)
-2. Install [C-compiler environment](https://wiki.python.org/moin/WindowsCompilers) or [Visual Studio 2019 Community edition](https://visualstudio.microsoft.com/downloads/)
+1. Install [Python 3.10](https://www.python.org/downloads)
+2. Install [C-compiler environment](https://wiki.python.org/moin/WindowsCompilers) or [Visual Studio 2022 Community edition](https://visualstudio.microsoft.com/downloads/)
 3. Check for latest repository updates from [https://github.com/kliment/Printrun](https://github.com/kliment/Printrun.git) or here
 
 ### Building
-In the root of the repository you will find a batch script called release_windows_new.bat. You will find it only in branch Gauge as it is quite new.
+In the root of the repository you will find a batch script called release_windows_new.bat.
 Open in this directory a command line window and call the batch by typing [release_windows_new.bat] followed by [enter]. The batch will start and do what it need to do. Keep patient while the file is running First time you run this it will take a little bit more time.
 
 What the scrip will do:
@@ -129,7 +133,7 @@ What the scrip will do:
 4. Check for outdated modules that need to be updated and update them
 5. Check if virtual environment needs an update and do it
 6. Check for existing variants of gcoder_line.cp??-win_amd??.pyd and delete them (to prevent errors and incompatibilities)
-7. Compile Pronterface.exe
+7. Compile Pronterface.exe and Pronsole.exe
 8. Copy localization files to .\dist
 9. Go to directory .\dist, list files and ends the activity
 
