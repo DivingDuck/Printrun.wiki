@@ -2,18 +2,18 @@ This instruction is for building a Windows 10 version of Printrun.
 
 ## Building it step by step manual:
 
-Please download/update to actual [Python release](https://www.python.org/downloads/windows/). Please choose latest Python 3.7.x (64bit). Version 3.8 isn't supported by VS2019 up to now.
+Please download/update to actual [Python release](https://www.python.org/downloads/windows/). Please choose latest Python 3.10.x (64bit).
 
 This instruction is based on file buildinstructions.txt and differ only on parts that need to be changed for VS2019 (at least for me). Leave me a comment if you have suggestions for better ways doing this.
 
-1. Open a new project in VS2019 and clone the project from [https://github.com/kliment/Printrun](https://github.com/kliment/Printrun.git)
+1. Open a new project in Visual Studio and clone the project from [https://github.com/kliment/Printrun](https://github.com/kliment/Printrun.git)
 
 2. Mark pronterface.py as start element for the project and open it once in editor.
-Visual Studio 2019 will now recognize the file requirments.txt and ask for creating a virtual environment. Confirm with Yes and follow step 3.
+Visual Studio will now recognize the file requirments.txt and ask for creating a virtual environment. Confirm with Yes and follow step 3.
 
-3. Create a new virtual environment with name **v3** for actual Python 3.7 (64bit) as actual environment. This will take some time.
+3. Create a new virtual environment with name **v3** for actual Python 3.10 (64bit) as actual environment. This will take some time.
 
-   Please update after installation all modules to its actual versions. There is one module that should not updated to the last version: use pyglet version 1.5.7 instead of latest version 2.0.dev0. Here you can find a listing of [**module versions**](https://github.com/DivingDuck/Printrun/wiki/List-of-Python-module-versions-for-Windows-10) that I use for building an executable Windows 10 file.
+   Please update after installation all modules to its actual versions. There is one module that should not updated to the last version: use pyglet version 1.5.7 instead of version 2.x(not compatible). Here you can find a listing of [**module versions**](https://github.com/DivingDuck/Printrun/wiki/List-of-Python-module-versions-for-Windows-10) that I use for building an executable Windows 10 file.
 
    **Note:** Please check that you select the new environment (v3) as actual Python environment
 
@@ -31,7 +31,7 @@ Visual Studio 2019 will now recognize the file requirments.txt and ask for creat
 
    ~`pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip`~
 
-   Solved, use the latest pyinstaller v4.1
+   Solved, use the latest pyinstaller
 
 8. Building Pronterface.exe
 
