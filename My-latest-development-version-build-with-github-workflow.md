@@ -144,6 +144,13 @@ In case you get the error `--- Logging error ---`: The workaround is to set the 
 
 Changes are merged into original repository from Kliment.
 
-**https://github.com/DivingDuck/Printrun/actions/runs/4157051559**
+https://github.com/DivingDuck/Printrun/actions/runs/4157051559
+
+**2023-03-29**
+Based on the official release version 2.0.0.
+
+In addition includes latest updates from the original repository and exchange of module pyreadline to pyreadline3. See issue https://github.com/kliment/Printrun/issues/1332
+
+**https://github.com/DivingDuck/Printrun/actions/runs/4558644633**
 
 Scroll to bottom and choose one of the artifacts.
