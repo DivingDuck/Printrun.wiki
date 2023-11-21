@@ -153,4 +153,17 @@ In addition includes latest updates from the original repository and exchange of
 
 **https://github.com/DivingDuck/Printrun/actions/runs/4558644633**
 
+
+### Branch [rm_cairosvg](https://github.com/DivingDuck/Printrun/tree/rm_cairosvg)
+
+**2023-11-21**
+
+Based on the official release version 2.0.1.
+
+In addition includes latest updates from the original repository (especially the latest changes from neofelis2X regarding projectlayer).
++Remove cairosvg from windows build. Since merge of #1387 we use wxPython.svg instead. 
+Packages cairosvg, cffi, cairocffi and submodule PrintrunGTK3 are not longer needed for projectlayer.py and became obsolete.
+
+**https://github.com/DivingDuck/Printrun/actions/runs/6949387971**
+
 Scroll to bottom and choose one of the artifacts.
