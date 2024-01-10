@@ -161,9 +161,14 @@ In addition includes latest updates from the original repository and exchange of
 Based on the official release version 2.0.1.
 
 In addition includes latest updates from the original repository (especially the latest changes from neofelis2X regarding projectlayer).
-+Remove cairosvg from windows build. Since merge of #1387 we use wxPython.svg instead. 
++Remove cairosvg from windows build. Since merge of [#1387](https://github.com/kliment/Printrun/pull/1387) we use wxPython.svg instead. 
 Packages cairosvg, cffi, cairocffi and submodule PrintrunGTK3 are not longer needed for projectlayer.py and became obsolete.
 
-**https://github.com/DivingDuck/Printrun/actions/runs/6949387971**
+~~https://github.com/DivingDuck/Printrun/actions/runs/6949387971~~
+
+**2024-01-10**
+In addition  remove support for Python 3.7. Please find a list of all changes here: https://github.com/kliment/Printrun/pull/1400
+
+**https://github.com/DivingDuck/Printrun/actions/runs/7465958653**
 
 Scroll to bottom and choose one of the artifacts.
