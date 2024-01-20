@@ -165,6 +165,8 @@ In addition includes latest updates from the original repository (especially the
 Packages cairosvg, cffi, cairocffi and submodule PrintrunGTK3 are not longer needed for projectlayer.py and became obsolete.
 I add support for x86 (32-bit windows version) and Python version 3.11. Pronsole.exe is now part of the windows executable file set.
 
+**Pre-Releases:**
+
 ~~https://github.com/DivingDuck/Printrun/actions/runs/6949387971~~
 
 **2024-01-10**
@@ -202,6 +204,8 @@ Translation files:
 Slightly updated.
 
 Pull request: https://github.com/kliment/Printrun/pull/1406
+
+**Pre-Releases:**
 
 https://github.com/DivingDuck/Printrun/actions/runs/7596199423
 
