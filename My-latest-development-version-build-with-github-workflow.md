@@ -176,6 +176,8 @@ Changes are merged into original master repository from Kliment and back into my
 
 ### Branch [upd_translation](https://github.com/DivingDuck/Printrun/tree/upd_translation)
 
+Update for all translation files as preparation for a new release.
+
 **2024-01-20**
 
 pronterface.py:
