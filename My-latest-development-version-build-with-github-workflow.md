@@ -163,6 +163,7 @@ Based on the official release version 2.0.1.
 In addition includes latest updates from the original repository (especially the latest changes from neofelis2X regarding projectlayer).
 +Remove cairosvg from windows build. Since merge of [#1387](https://github.com/kliment/Printrun/pull/1387) we use wxPython.svg instead. 
 Packages cairosvg, cffi, cairocffi and submodule PrintrunGTK3 are not longer needed for projectlayer.py and became obsolete.
+I add support for x86 (32-bit windows version) and Python version 3.11. Pronsole.exe is now part of the windows executable file set.
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/6949387971~~
 
@@ -170,5 +171,34 @@ Packages cairosvg, cffi, cairocffi and submodule PrintrunGTK3 are not longer nee
 In addition  remove support for Python 3.7. Please find a list of all changes here: https://github.com/kliment/Printrun/pull/1400
 
 **https://github.com/DivingDuck/Printrun/actions/runs/7465958653**
+
+Changes are merged into original master repository from Kliment and back into my master branch.
+
+### Branch [upd_translation](https://github.com/DivingDuck/Printrun/tree/upd_translation)
+
+**2024-01-20**
+
+pronterface.py:
+- Add more translation strings
+- Fix wrong translation string that cause pygettext.py an extraction error (Line 1748).
+
+projectlayer.py:
+- Minor update for a tool tip string
+
+pronsole.py:
+- Most of strings are translatable now.
+- Line 851, add baud rate 250000 for complete_connect
+
+Translation files:
+- Removed plater localization files for all languages
+- Updated general translation template
+- Updated translation files and deleted unused translation strings for all existing localization's.
+- German translation is 100% complete. Review is welcome.  
+- All other language translations need an update from translators.
+
+.gitignore:
+Slightly updated.
+
+https://github.com/DivingDuck/Printrun/actions/runs/7596199423
 
 Scroll to bottom and choose one of the artifacts.
