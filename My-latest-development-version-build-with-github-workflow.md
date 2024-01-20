@@ -201,6 +201,8 @@ Translation files:
 .gitignore:
 Slightly updated.
 
+Pull request: https://github.com/kliment/Printrun/pull/1406
+
 https://github.com/DivingDuck/Printrun/actions/runs/7596199423
 
 Scroll to bottom and choose one of the artifacts.
