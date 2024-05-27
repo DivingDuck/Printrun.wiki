@@ -160,7 +160,9 @@ In addition includes latest updates from the original repository and exchange of
 **https://github.com/DivingDuck/Printrun/actions/runs/4558644633**
 
 
-### Branch [rm_cairosvg](https://github.com/DivingDuck/Printrun/tree/rm_cairosvg)
+### Branch [rm_cairosvg](https://github.com/DivingDuck/Printrun/tree/rm_cairosvg) (is outdated pls. use branch upd_translation)
+
+<details>
 
 **2023-11-21**
 
@@ -183,7 +185,10 @@ In addition  remove support for Python 3.7. Please find a list of all changes he
 
 Changes are merged into original master repository from Kliment and back into my master branch.
 
+</details>
+
 ### Branch [upd_translation](https://github.com/DivingDuck/Printrun/tree/upd_translation)
+Based on the official release version 2.0.1, Branch rm_cairosvg and all additional updates from Branch master
 
 Update for all translation files as preparation for a new release.
 
