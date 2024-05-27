@@ -75,6 +75,7 @@ In addition add sub module PrintrunGTK3 via:
 **Pre-Releases:**
 
 **2022-08-22**
+
 First automated build for Python 3.10. I update the workflow for windows buildpackage-win (2).yml, release_windows.bat and requirements.txt.
 In addition there was an compiler error in projectlayer.py where the two functions DrawBitmap and callLater expect integer values instead of an float value for offsets and time.
 
@@ -90,6 +91,7 @@ Latest update from Kliment [Look in imagefile and pixmap paths as created by pip
 Scroll to bottom and choose one of the artifacts.
 
 **2022-12-21**
+
 Correction for xwPython. wxPython 4.2 is released for quite some time now. I removed the development version of wxPython in release_windows.bat, requirements.txt and github action workflow for windows ([buildpackage-win (2).yml](https://github.com/DivingDuck/Printrun/blob/testPython3.10/.github/workflows/buildpackage-win%20(2).yml)) and add Python 3.10 which work fine for Windows 10. 
 
 There seems to be a problem for the mac version that is not fixed for now.
@@ -100,6 +102,7 @@ Modification for requirements.txt and release_windows.bat
 ~~https://github.com/DivingDuck/Printrun/actions/runs/3748727767~~
 
 **2023-01-30**
+
 Add latest updates from Kliment. In addition I need to downgrade the latest cairosvg version to < 2.6.0 because of a locale error when running the projector feature. wxPython 4.2.0 will be the minimum version from now on. Change in requirements.txt:
 wxPython >= 4.2.0, 
 cairosvg >= 1.0.9, < 2.6.0
@@ -118,6 +121,7 @@ Scroll to bottom and choose one of the artifacts.
 ### Branch master
 
 **2023-02-03**
+
 Branch master is now updated with all changes from branch Test and testPython3.10. In addition all updates from here are now integrated in the [original repository from Kliment](https://github.com/kliment/Printrun) and updated with the latest additional changes from there.
 
 **Source code**
@@ -134,6 +138,7 @@ In addition update submodule PrintrunGTK3 via:
 https://github.com/DivingDuck/Printrun/actions/runs/4082620553
 
 **2023-02-12**
+
 Updated translation templates, German translation and solve issue #1295 and #1300 (Logging error):
 
 <details>
@@ -147,6 +152,7 @@ Changes are merged into original repository from Kliment.
 https://github.com/DivingDuck/Printrun/actions/runs/4157051559
 
 **2023-03-29**
+
 Based on the official release version 2.0.0.
 
 In addition includes latest updates from the original repository and exchange of module pyreadline to pyreadline3. See issue https://github.com/kliment/Printrun/issues/1332
@@ -170,6 +176,7 @@ I add support for x86 (32-bit windows version) and Python version 3.11. Pronsole
 ~~https://github.com/DivingDuck/Printrun/actions/runs/6949387971~~
 
 **2024-01-10**
+
 In addition  remove support for Python 3.7. Please find a list of all changes here: https://github.com/kliment/Printrun/pull/1400
 
 **https://github.com/DivingDuck/Printrun/actions/runs/7465958653**
@@ -201,12 +208,115 @@ Translation files:
 - All other language translations need an update from translators.
 
 .gitignore:
-Slightly updated.
+- Slightly updated.
 
-Pull request: https://github.com/kliment/Printrun/pull/1406
+**2024-01-30**
+
+readme.md:
+
+- Slightly modified note for osx users: "right click" to "right- or ctrl click". See https://github.com/kliment/Printrun/issues/1405
+
+viz.py:
+
+- Add more translations strings
+
+gcodeplater.py:
+
+- Missing translation for line 97: Window title "G-Code Plate Builder"
+
+gcview.py:
+
+- correct string from "Fit to plate" to "Fit to view" and add long help
+- add missing Reset view [R]
+- made windows title translatable 'G-Code Viewer' line 527
+- shortcut [+] works for numeric keypad, but not for keyboard
+- Line 73: ZOOM_IN_KEYS = wx.WXK_PAGEDOWN, 388, wx.WXK_RIGHT, ord('=')
+    Guess, this was a mistaken input, so I changed ord('=') to ord('+')
+    This will take care that users w/o numeric key pad can use zoom with [+]
+
+stltool.py
+
+- add translation
+
+stlplatter.py
+
+- add some translation strings
+
+Over all the translations strings increased from 603 to 792 up to now. I must say I'm surprised about the amount we already have (and it is still not complete (eg. gcoder.py what I will left open for now)
+
+**2024-02-10**
+
+pronterface.py:
+
+- During my tests I found an additional problem with keyboard short cuts that prevent inputs of some characters in the in the console window, is fixed now
+
+buildpackage-win.yml and release_windows.bat:
+
+- In addition I also fixed the low case for program names to capital case as @neofelis2X mentioned for your update in https://github.com/kliment/Printrun/pull/1407 in the windows build action
+
+release_windows.bat:
+
+- add locale to distribution folder so that it is part of the file set for distribution
+
+gcview.py:
+
+- Delete spurious spaces as mentioned from you
+
+log.py:
+
+- more translation
+
+buildpackage-win.yml:
+
+- The windows build include the translation files to the distribution package
+
+**2024-04-14**
+
+- Move user inquiry on first place before initializing the exit procedure, make the consequences of exit a print more transparent https://github.com/kliment/Printrun/issues/1415
+
+- When hit temp button Off for heater or bed a conversion error occurs and heaters won't go off:
+Error message: "You must enter a temperature. (ValueError("could not convert string to float: 'off'"))"
+
+- Update translation master and language files.
+
+**2024-04-17**
+
+- pronsole.py, set_temp_preset, self.temps, and self.bedtemps:
+Different notation in upper and lower case for filament types causes Pronterface to list double filament preset entries. Changed filament names to upper case.
+
+- Update translation master and language files.
+
+**2024-05-25**
+
+printrun/pronsole.py and printrun/gcview.py
+- Typo correction and update of translation files
+
+**2024-05-26**
+
+printrun/pronterface.py
+- Fix problem with SD-Printing that cause a none type error
+
+printrun/pronsole.py and requirements.txt
+- fix issue https://github.com/kliment/Printrun/issues/1420 (replacement for appdirs)
+
+printrun/pronsole.py
+- and polish % progress for sd print in pronsole window
+
+printrun/pronterface.py
+- Update copyright information from 2020 to 2024
+
+Includes also all actual updates from Branch master
+
+Pull requests: 
+-https://github.com/kliment/Printrun/pull/1406
+-https://github.com/kliment/Printrun/pull/1426
+
+Changes are merged into original master repository from Kliment and back into my master branch.
 
 **Pre-Releases:**
 
-https://github.com/DivingDuck/Printrun/actions/runs/7596199423
+~https://github.com/DivingDuck/Printrun/actions/runs/7596199423~
+
+https://github.com/DivingDuck/Printrun/actions/runs/9251122277
 
 Scroll to bottom and choose one of the artifacts.
