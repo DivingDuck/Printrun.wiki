@@ -162,7 +162,9 @@ In addition includes latest updates from the original repository and exchange of
 **2024-05-27**
 
 Based on latest build before releasing 2.1.0
+
 Windows: https://github.com/DivingDuck/Printrun/actions/runs/9251508546
+
 MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/9251508548
 
 
