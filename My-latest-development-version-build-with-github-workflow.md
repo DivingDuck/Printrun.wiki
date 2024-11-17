@@ -84,6 +84,7 @@ Supported Python versions are 3.7, 3.8, 3.9 and 3.10. Only 64 bit versions. 32 b
 ~~https://github.com/DivingDuck/Printrun/actions/runs/2905413578~~
 
 **2022-09-11**
+
 Latest update from Kliment [Look in imagefile and pixmap paths as created by pip (#1285) ](https://github.com/kliment/Printrun/commit/e60a93fd6c0216d57f5dc0a78118e89e9fda2d9a)
 
 ~~https://github.com/DivingDuck/Printrun/actions/runs/3033384783~~
@@ -119,6 +120,8 @@ Scroll to bottom and choose one of the artifacts.
 </details>
 
 ### Branch master
+
+<details>
 
 **2023-02-03**
 
@@ -167,7 +170,15 @@ Windows: https://github.com/DivingDuck/Printrun/actions/runs/9251508546
 
 MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/9251508548
 
+</details>
 
+**2024-10-24**
+
+Last build before releasing 2.2.0
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/11502620811
+
+MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/11502620804
 
 
 ### Branch [rm_cairosvg](https://github.com/DivingDuck/Printrun/tree/rm_cairosvg) (is outdated pls. use branch upd_translation)
@@ -189,7 +200,7 @@ I add support for x86 (32-bit windows version) and Python version 3.11. Pronsole
 
 **2024-01-10**
 
-In addition  remove support for Python 3.7. Please find a list of all changes here: https://github.com/kliment/Printrun/pull/1400
+In addition remove support for Python 3.7. Please find a list of all changes here: https://github.com/kliment/Printrun/pull/1400
 
 **https://github.com/DivingDuck/Printrun/actions/runs/7465958653**
 
@@ -197,7 +208,8 @@ Changes are merged into original master repository from Kliment and back into my
 
 </details>
 
-### Branch [upd_translation](https://github.com/DivingDuck/Printrun/tree/upd_translation)
+### Branch [upd_translation](https://github.com/DivingDuck/Printrun/tree/upd_translation) (is outdated pls. use branch master)
+<details>
 Based on the official release version 2.0.1, Branch rm_cairosvg and all additional updates from Branch master
 
 Update for all translation files as preparation for a new release.
@@ -334,4 +346,153 @@ Changes are merged into original master repository from Kliment and back into my
 
 https://github.com/DivingDuck/Printrun/actions/runs/9251122277
 
+</details>
+
+### Branch [PythonSupport3.12_3.13](https://github.com/DivingDuck/Printrun/tree/PythonSupport3.12_3.13)
+
+<details>
+
+**2024-11-16**
+
+Based on Release 2.2.0.
+
+Initial build, add Support for Python 3.12 and 3.13 for Windows builds. Build with 3.13 is still experimental. It builds the binaries but due to compiling errors in library pyglet version 1.5.29 we miss the support for 3D visualization. Beside this Pronterface and Pronsole is fully functional.
+
+<details>
+
+**Changes in release_windows.bat:**
+
+1. Change pyglet==1.5.27 to pyglet==1.5.29
+2. Add Python 3.12 and 3.13 as build option, remove support for Python 3.7
+   Python 3.13 is still experimental as there is for now no 3D visualization available because of incompatibility issues with pyglet
+3. Add library pytest to additional libraries
+4. Add removal of gcoder_line.cp???-win_amd??.pyd files with python versions that have 3 instead of 2 digits
+5. Remove folder \build in addition as it will not removed any longer automatically in the build process
+6. Remove manual fix for pillow==9.5 as no longer needed
+
+**Add additional batch script for cleaning former compiling- and __pycache__ artifacts**
+
+> CleanCacheFiles.bat
+
+**Changes in requirements.txt:**
+
+>Remove dedicated version for pillow in Windows build environment
+
+```
+  pillow < 10.0; sys_platform == 'win32'
+   --> to: `pillow ;sys_platform == 'win32'
+```
+ 
+**Changes in buildpackage-win.yml:**
+
+>Add support for Python 3.12 and 3.13 and mark Python 3.13 as experimental
+
+**Various fixes for visible SyntaxError warnings of invalid escape sequence when compiling with Python 3.12 and 3.13**
+(in question to become in Python >3.13 a syntax error)
+
+>See https://docs.python.org/dev/whatsnew/3.6.html#deprecated-python-behavior:
+
+>A backslash-character pair that is not a valid escape sequence now generates a DeprecationWarning. 
+>Although this will eventually become a SyntaxError, that will not be for several Python releases. 
+>(Contributed by Emanuel Barry in bpo-27364.)
+
+>and https://docs.python.org/3/reference/lexical_analysis.html, Chapter 2.4.1.1. Escape sequences:
+
+>Changed in version 3.6: Unrecognized escape sequences produce a DeprecationWarning.
+>Changed in version 3.12: Unrecognized escape sequences produce a SyntaxWarning. In a future Python version they will be eventually a SyntaxError.
+
+**Solution:** Change string to raw string when escape sequences are involved
+
+
+```
+   \printrun\pronterface.py:2099: SyntaxWarning: invalid escape sequence '\d'
+     self.sdfiles.append(re.sub(" \d+$", "", line.strip().lower()))  # NOQA
+   --> to: self.sdfiles.append(re.sub(r" \d+$", "", line.strip().lower()))  # NOQA 
+```
+```
+   \printrun\pronsole.py:61: SyntaxWarning: invalid escape sequence '\d'
+     tempreading_exp = re.compile('\\bT\d*:')
+   --> to: tempreading_exp = re.compile(r'\\bT\d*:')
+```
+```
+   \printrun\pronsole.py:201: SyntaxWarning: invalid escape sequence '\d'
+     self.lineignorepattern=re.compile("ok ?\d*$|.*busy: ?processing|.*busy: ?heating|.*Active Extruder: ?\d*$")
+   --> to: self.lineignorepattern = re.compile(r"ok ?\d*$|.*busy: ?processing|.*busy: ?heating|.*Active Extruder: ?\d*$")
+```
+```
+   \printrun\pronsole.py:1140: SyntaxWarning: invalid escape sequence '\d'
+     self.sdfiles.append(re.sub(" \d+$","",line.strip().lower()))
+   --> to: self.sdfiles.append(re.sub(r" \d+$","",line.strip().lower()))
+```
+```
+   \printrun\gcoder.py:28: SyntaxWarning: invalid escape sequence '\('
+     gcode_exp = re.compile("\([^\(\)]*\)|;.*|[/\*].*\n|([%s])\s*([-+]?[0-9]*\.?[0-9]*)" % to_parse)
+   --> to: gcode_exp = re.compile(r"\([^\(\)]*\)|;.*|[/\*].*\n|([%s])\s*([-+]?[0-9]*\.?[0-9]*)" % to_parse)
+```
+```  
+   \printrun\gcoder.py:29: SyntaxWarning: invalid escape sequence '\('
+     gcode_strip_comment_exp = re.compile("\([^\(\)]*\)|;.*|[/\*].*\n")
+   --> to: gcode_strip_comment_exp = re.compile(r"\([^\(\)]*\)|;.*|[/\*].*\n")
+```
+```
+   \printrun\gcoder.py:30: SyntaxWarning: invalid escape sequence '\('
+     m114_exp = re.compile("\([^\(\)]*\)|[/\*].*\n|([XYZ]):?([-+]?[0-9]*\.?[0-9]*)")
+   --> to: m114_exp = re.compile(r"\([^\(\)]*\)|[/\*].*\n|([XYZ]):?([-+]?[0-9]*\.?[0-9]*)")
+```
+```
+   \printrun\gcoder.py:31: SyntaxWarning: invalid escape sequence '\('
+     specific_exp = "(?:\([^\(\)]*\))|(?:;.*)|(?:[/\*].*\n)|(%s[-+]?[0-9]*\.?[0-9]*)"
+   --> to: specific_exp = "(?:\([^\(\)]*\))|(?:;.*)|(?:[/\*].*\n)|(%s[-+]?[0-9]*\.?[0-9]*)"
+```
+```
+   \printrun\device.py:209: SyntaxWarning: invalid escape sequence '\.'
+     host_regexp = re.compile("^(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-zA-Z0-9]|[a-zA-Z0-9][a-zA-Z0-9\-]*[a-zA-Z0-9])\.)*([A-Za-z0-9]|[A-Za-z0-9][A-Za-z0-9\-]*[A-Za-z0-9])$")
+   --> to: host_regexp = re.compile("^(([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-zA-Z0-9]|[a-zA-Z0-9][a-zA-Z0-9\-]*[a-zA-Z0-9])\.)*([A-Za-z0-9]|[A-Za-z0-9][A-Za-z0-9\-]*[A-Za-z0-9])$")
+```
+```
+   \printrun\gcodeplater.py:48: SyntaxWarning: invalid escape sequence '\.'
+     rewrite_exp = re.compile("(%s)" % "|".join(["X([-+]?[0-9]*\.?[0-9]*)",
+   --> to: rewrite_exp = re.compile("(%s)" % "|".join([r"X([-+]?[0-9]*\.?[0-9]*)",
+```
+```  
+   \printrun\gcodeplater.py:49: SyntaxWarning: invalid escape sequence '\.'
+     "Y([-+]?[0-9]*\.?[0-9]*)"]))
+   --> to: r"Y([-+]?[0-9]*\.?[0-9]*)"]))
+```
+
+**Won't be fixed because external library and do not harm:**
+
+```
+   \v3\Lib\site-packages\pyglet\gl\wgl.py:36: SyntaxWarning: invalid escape sequence '\c'
+     """Wrapper for C:\cygwin\home\Alex\pyglet\tools\wgl.h
+```  
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/11872868348
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/11872868353
+
+</details>
+
+**2024-11-17**
+
+* Windows builds with all supported Python versions at Github activated for testing. 
+
+* Local Windows build set to Python 3.12 for further testing
+
+<details>
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/11877978984
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/11877978982
+
+</details>
+</details>
+
+
+**Latest Pre-Releases:**
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/11877978984
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/11877978982
+
 Scroll to bottom and choose one of the artifacts.
+
