@@ -119,68 +119,6 @@ Scroll to bottom and choose one of the artifacts.
 
 </details>
 
-### Branch master
-
-<details>
-
-**2023-02-03**
-
-Branch master is now updated with all changes from branch Test and testPython3.10. In addition all updates from here are now integrated in the [original repository from Kliment](https://github.com/kliment/Printrun) and updated with the latest additional changes from there.
-
-**Source code**
-https://github.com/DivingDuck/Printrun/tree/master
-
-In addition update submodule PrintrunGTK3 via:
-
-> `git submodule update --init --recursive`
-
-(See updated [Windows install instructions](https://github.com/DivingDuck/Printrun/tree/master#windows-1))
-
-**Pre-Releases:**
-
-https://github.com/DivingDuck/Printrun/actions/runs/4082620553
-
-**2023-02-12**
-
-Updated translation templates, German translation and solve issue #1295 and #1300 (Logging error):
-
-<details>
-In case you get the error `--- Logging error ---`: The workaround is to set the logging path manually to an exiting location. See issue: https://github.com/kliment/Printrun/issues/1295
-
-![LogPath](https://user-images.githubusercontent.com/8143022/214117942-aaf9c994-f3e9-4a3f-b8a5-34b8ea6b692b.PNG)
-</details>
-
-Changes are merged into original repository from Kliment.
-
-https://github.com/DivingDuck/Printrun/actions/runs/4157051559
-
-**2023-03-29**
-
-Based on the official release version 2.0.0.
-
-In addition includes latest updates from the original repository and exchange of module pyreadline to pyreadline3. See issue https://github.com/kliment/Printrun/issues/1332
-
-**https://github.com/DivingDuck/Printrun/actions/runs/4558644633**
-
-**2024-05-27**
-
-Based on latest build before releasing 2.1.0
-
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/9251508546
-
-MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/9251508548
-
-</details>
-
-**2024-10-24**
-
-Last build before releasing 2.2.0
-
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/11502620811
-
-MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/11502620804
-
-
 ### Branch [rm_cairosvg](https://github.com/DivingDuck/Printrun/tree/rm_cairosvg) (is outdated pls. use branch upd_translation)
 
 <details>
@@ -348,6 +286,76 @@ https://github.com/DivingDuck/Printrun/actions/runs/9251122277
 
 </details>
 
+### Branch master
+
+<details>
+
+**2023-02-03**
+
+Branch master is now updated with all changes from branch Test and testPython3.10. In addition all updates from here are now integrated in the [original repository from Kliment](https://github.com/kliment/Printrun) and updated with the latest additional changes from there.
+
+**Source code**
+https://github.com/DivingDuck/Printrun/tree/master
+
+In addition update submodule PrintrunGTK3 via:
+
+> `git submodule update --init --recursive`
+
+(See updated [Windows install instructions](https://github.com/DivingDuck/Printrun/tree/master#windows-1))
+
+**Pre-Releases:**
+
+https://github.com/DivingDuck/Printrun/actions/runs/4082620553
+
+**2023-02-12**
+
+Updated translation templates, German translation and solve issue #1295 and #1300 (Logging error):
+
+<details>
+In case you get the error `--- Logging error ---`: The workaround is to set the logging path manually to an exiting location. See issue: https://github.com/kliment/Printrun/issues/1295
+
+![LogPath](https://user-images.githubusercontent.com/8143022/214117942-aaf9c994-f3e9-4a3f-b8a5-34b8ea6b692b.PNG)
+</details>
+
+Changes are merged into original repository from Kliment.
+
+https://github.com/DivingDuck/Printrun/actions/runs/4157051559
+
+**2023-03-29**
+
+Based on the official release version 2.0.0.
+
+In addition includes latest updates from the original repository and exchange of module pyreadline to pyreadline3. See issue https://github.com/kliment/Printrun/issues/1332
+
+**https://github.com/DivingDuck/Printrun/actions/runs/4558644633**
+
+**2024-05-27**
+
+Based on latest build before releasing 2.1.0
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/9251508546
+
+MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/9251508548
+
+
+**2024-10-24**
+
+Last build before releasing 2.2.0
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/11502620811
+
+MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/11502620804
+
+</details>
+
+**2024-11-25**
+
+In addition includes latest update #1314 from the Kliment's master repository.
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/12006222224
+
+MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/12006222208
+
 ### Branch [PythonSupport3.12_3.13](https://github.com/DivingDuck/Printrun/tree/PythonSupport3.12_3.13)
 
 <details>
@@ -356,7 +364,7 @@ https://github.com/DivingDuck/Printrun/actions/runs/9251122277
 
 Based on Release 2.2.0.
 
-Initial build, add Support for Python 3.12 and 3.13 for Windows builds. Build with 3.13 is still experimental. It builds the binaries but due to compiling errors in library pyglet version 1.5.29 we miss the support for 3D visualization. Beside this Pronterface and Pronsole is fully functional.
+Initial build, add Python 3.12 and 3.13 support for Windows builds. Build with 3.13 is still experimental. It builds the binaries but due to compiling errors in library pyglet version 1.5.29 we miss the support for 3D visualization. Beside this Pronterface and Pronsole is fully functional.
 
 <details>
 
@@ -485,14 +493,38 @@ Windows: https://github.com/DivingDuck/Printrun/actions/runs/11877978984
 MacOS: https://github.com/DivingDuck/Printrun/actions/runs/11877978982
 
 </details>
+
 </details>
+
+**2024-11-25**
+
+Better processing for updating outdated modules regarding workarounds for local Windows builds. In the past we updated all outdated modules, then uninstall and reinstall those modules with a workaround. This took care that the local development environment was always updated to the latest version for all used libraries except for those we need older versions. 
+
+There is no additional change necessary for Windows Github actions as they always build the binaries from scratch with the latest versions as defined in file requirements.txt
+
+Changes for release_windows.bat:
+
+In the past we updated all outdated modules and then uninstall and reinstall those modules with workaround. This took care that the local development environment was always updated to the latest version for all used libraries except for those we need older versions. 
+* --exclude pyglet: workaround, needs to be below 2.0 (isn't compatible)
+* --exclude pefile: workaround, (Windows) Pin pefile != 2024.8.26 due to performance regression in pefile 2024.8.26 that heavily impacts PyInstaller’s binary dependency analysis and binary-vs-data classification. See https://pyinstaller.org/en/stable/CHANGES.html#pyinstaller-core
+
+Include in addition latest update #1314 from the Kliment's master repository.
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/12007185211
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/12007185214
+
+</details>
+
 
 
 **Latest Pre-Releases:**
 
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/11877978984
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/12007185211
 
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/11877978982
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/12007185214
 
 Scroll to bottom and choose one of the artifacts.
 
