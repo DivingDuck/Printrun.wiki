@@ -518,13 +518,55 @@ MacOS: https://github.com/DivingDuck/Printrun/actions/runs/12007185214
 
 </details>
 
+**2024-12-12**
 
+Changes for release_windows.bat:
+
+* Python 3.13 (x86 and x64) is now supported as pyglet became an update (to version 1.5.30) and is now compatible with 3.13. The experimental 3.13t (the experimental free-threaded mode) is not supported for now as there are a libraries that do not support that version jet (like wxPython).
+* Remove library pypiwin32 and add pywin32 as this version seems to be more supported and compatible with all our supported Python versions for windows. See https://pypi.org/project/pywin32/ and https://pypi.org/project/pypiwin32/
+* Python 3.13 x64 is set as actual version for testing
+
+Changes in buildpackage-win.yml
+
+* Python 3.13 not longer experimental. We build now all supported Python versions as shown below
+
+**Test with Windows 10:**
+|Py version| x86 | x64 |
+|----------|-----|-----|
+|3.13.1t| no | no |
+|3.13.1| ok | ok |
+|3.12.8| ok | ok |
+|3.11.9| ok | ok |
+|3.10.11| ok | ok |
+|3.9.13| ok | ok |
+|3.8.10| no | ok |
+
+Changes in buildpackage-mac.yml:
+
+* macos-12 is no longer supported and is now removed. I add macos-13, macos-14 and macos-15 to the workflow for testing. (see https://github.com/kliment/Printrun/issues/1461)
+* Python 3.10 is no longer supported for macos-14 and newer, so is now removed (but still build a package for macos-13 only). I add Python 3.11, 3.12 and 3.13 to the workflow for testing.
+
+build-wheels.yml:
+
+* macos-12 is no longer supported and is now removed. I add macos-13 for testing.
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/12306812563
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/12306812558
+
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/12306812540
+
+</details>
 
 **Latest Pre-Releases:**
 
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/12007185211
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/12306812563
 
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/12007185214
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/12306812558
+
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/12306812540
 
 Scroll to bottom and choose one of the artifacts.
 
