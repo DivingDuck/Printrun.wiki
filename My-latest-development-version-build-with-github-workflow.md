@@ -522,7 +522,7 @@ MacOS: https://github.com/DivingDuck/Printrun/actions/runs/12007185214
 
 Changes for release_windows.bat:
 
-* Python 3.13 (x86 and x64) is now supported as pyglet became an update (to version 1.5.30) and is now compatible with 3.13. The experimental 3.13t (the experimental free-threaded mode) is not supported for now as there are a libraries that do not support that version jet (like wxPython).
+* Python 3.13 (x86 and x64) is now supported as pyglet became an update (to version 1.5.30, https://github.com/pyglet/pyglet/pull/1243) and is now compatible with 3.13. The experimental 3.13t (the experimental free-threaded mode) is not supported for now as there are a libraries that do not support that version jet (like wxPython).
 * Remove library pypiwin32 and add pywin32 as this version seems to be more supported and compatible with all our supported Python versions for windows. See https://pypi.org/project/pywin32/ and https://pypi.org/project/pypiwin32/
 * Python 3.13 x64 is set as actual version for testing
 
