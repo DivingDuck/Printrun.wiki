@@ -356,6 +356,18 @@ Windows: https://github.com/DivingDuck/Printrun/actions/runs/12006222224
 
 MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/12006222208
 
+**2025-02-14**
+
+In addition includes latest update #1473, #1477 #1478, #1479 #1480, #1482 from the Kliment's master repository.
+
+Windows:  https://github.com/DivingDuck/Printrun/actions/runs/13326591501
+
+MacOS: N/A
+
+Wheels: N/A
+
+
+
 ### Branch [PythonSupport3.12_3.13](https://github.com/DivingDuck/Printrun/tree/PythonSupport3.12_3.13)
 
 <details>
@@ -597,7 +609,7 @@ Latest updates:
 
 - update build workflow for macOS binaries:
         restrict platform builds [Restrict plattform builds for macos-13 to Python 3.11 and macos-14 to Python 3.13 only
-        add translation files to macOS distribution package (as we have for Windows
+        add translation files to macOS distribution package (as we have for Windows). This should solve #1429 as well
 - readme.md: Add new chapter Translating Pronterface
 
 <details>
@@ -610,13 +622,47 @@ Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13281831429
 
 </details>
 
+**2025-02-14**
+
+New updates:
+
+- Merge latest changes from master branch
+- README.md:
+
+   - Fix all typos as mentioned
+   - Put the chapter Translating Pronterface in hierarchy one up
+   - extend chapter translating a little bit
+   - add new chapter Important: Allow the application to run on Windows,
+   - I shamelessly copy the existing part from macOS and link to the related FAQ section of the wiki
+- Add README.md to the binary distribution package of Windows and macOS
+- pronsole.py:
+
+   - Fix two not translatable f-strings
+     Background is that pygettext.py can't handle f-strings and do ignore those strings with an error. The solution was a not so elegant translation string construct, but it works.
+- Update all translation files because of code changes. Translation for DE is 100% complete
+
+**Remark regarding Python**:
+
+With Python 3.12 the organization stop shipping the Tools collection. Part of the tool collection was the tool set of I16N, what included the tool for generating the translation file pronterface.pot (with pygettext.py) and creating the binary *.mo files (with msgfmt.py) as build in python solution at least for Windows.
+My solution is for now using the latest pygettext.py version of py 3.11 for this task and updating the *.po files / building the *.mo files with Poedit locally. Not elegant, but it is as it is. I'm quite happy that this is not automated with github actions up to now. It solves me some head-edge for now ...
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13332799964
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13332799975
+
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13332799938
+
+</details>
+
 **Latest Pre-Releases:**
 
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/13281831490
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13332799964
 
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13281831498
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13332799975
 
-Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13281831429
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13332799938
 
 Scroll to bottom and choose one of the artifacts.
 
