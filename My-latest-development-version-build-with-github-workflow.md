@@ -560,13 +560,34 @@ Wheels: https://github.com/DivingDuck/Printrun/actions/runs/12306812540
 
 </details>
 
+**2025-02-11**
+Latest updates:
+- add lastest updates from Kliment master branch
+- Change default Python version to 3.13 for Windows local builds
+- update build workflow for Windows binaries, restrict builds to Python 3.8 and 3.13
+- update build workflow for macOS binaries, restrict builds to macos13/14 with python3.11/3.13
+- update translation files
+- update readme.md, change Python 3.10 to 3.13 as default for Windows builds and add some more information for the Windows development environment.
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13281831490
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13281831498
+
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13281831429
+ 
+</details>
+
+
+
 **Latest Pre-Releases:**
 
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/12306812563
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13281831490
 
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/12306812558
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13281831498
 
-Wheels: https://github.com/DivingDuck/Printrun/actions/runs/12306812540
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13281831429
 
 Scroll to bottom and choose one of the artifacts.
 
