@@ -541,6 +541,26 @@ Changes in buildpackage-win.yml
 |3.9.13| ok | ok |
 |3.8.10| no | ok |
 
+**Tests with macOS** (https://github.com/kliment/Printrun/pull/1465#issuecomment-2546993438): 
+
+Platform | Python | x64 | macOS 12.7.6 [^1]  | macOS 15.1.1[^2]
+-- | -- | -- | :--: | :--:
+macos-13 | py 3.10 | ok | untested | untested
+macos-13 | py 3.11 | ok | yes | yes
+macos-13 | py 3.12 | ok | yes | yes
+macos-13 | py 3.13 | ok | yes | yes
+macos-14 | py 3.10 | no | no | no
+macos-14 | py 3.11 | ok | no | yes
+macos-14 | py 3.12 | ok | no | yes
+macos-14 | py 3.13 | ok | no | yes
+macos-15 | py 3.10 | no | no | no
+macos-15 | py 3.11 | ok | no | yes
+macos-15 | py 3.12 | ok | no | yes
+macos-15 | py 3.13 | ok | no | yes
+
+[^1]: Tested on a 2015 _Intel_ Macbook
+[^2]: Tested on a 2022 _M2_ Macbook
+
 Changes in buildpackage-mac.yml:
 
 * macos-12 is no longer supported and is now removed. I add macos-13, macos-14 and macos-15 to the workflow for testing. (see https://github.com/kliment/Printrun/issues/1461)
@@ -561,13 +581,24 @@ Wheels: https://github.com/DivingDuck/Printrun/actions/runs/12306812540
 </details>
 
 **2025-02-11**
+
 Latest updates:
+
 - add lastest updates from Kliment master branch
 - Change default Python version to 3.13 for Windows local builds
 - update build workflow for Windows binaries, restrict builds to Python 3.8 and 3.13
 - update build workflow for macOS binaries, restrict builds to macos13/14 with python3.11/3.13
 - update translation files
 - update readme.md, change Python 3.10 to 3.13 as default for Windows builds and add some more information for the Windows development environment.
+
+**2025-02-12**
+
+Latest updates:
+
+- update build workflow for macOS binaries:
+        restrict platform builds [Restrict plattform builds for macos-13 to Python 3.11 and macos-14 to Python 3.13 only
+        add translation files to macOS distribution package (as we have for Windows
+- readme.md: Add new chapter Translating Pronterface
 
 <details>
 
@@ -576,10 +607,8 @@ Windows: https://github.com/DivingDuck/Printrun/actions/runs/13281831490
 MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13281831498
 
 Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13281831429
- 
+
 </details>
-
-
 
 **Latest Pre-Releases:**
 
