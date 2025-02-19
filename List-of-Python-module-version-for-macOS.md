@@ -18,10 +18,9 @@ macos-15 | py 3.11 | ok | no | yes
 macos-15 | py 3.12 | ok | no | yes
 macos-15 | py 3.13 | ok | no | yes
 
-Footnotes
+[^1] Tested on a 2015 Intel Macbook
 
-   [^1]: Tested on a 2015 Intel Macbook
-   [^2]: Tested on a 2022 M2 Macbook
+[^2] Tested on a 2022 M2 Macbook
 
 https://github.com/kliment/Printrun/pull/1465#issuecomment-2546993438
 
