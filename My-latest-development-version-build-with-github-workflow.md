@@ -327,20 +327,27 @@ Based on the official release version 2.0.0.
 
 In addition includes latest updates from the original repository and exchange of module pyreadline to pyreadline3. See issue https://github.com/kliment/Printrun/issues/1332
 
+<details>
 **https://github.com/DivingDuck/Printrun/actions/runs/4558644633**
+</details>
 
 **2024-05-27**
 
 Based on latest build before releasing 2.1.0
 
+<details>
+
 Windows: https://github.com/DivingDuck/Printrun/actions/runs/9251508546
 
 MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/9251508548
 
+</details>
 
 **2024-10-24**
 
 Last build before releasing 2.2.0
+
+<details>
 
 Windows: https://github.com/DivingDuck/Printrun/actions/runs/11502620811
 
@@ -348,24 +355,46 @@ MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/11502620804
 
 </details>
 
+</details>
+
 **2024-11-25**
 
 In addition includes latest update #1314 from the Kliment's master repository.
+
+<details>
 
 Windows: https://github.com/DivingDuck/Printrun/actions/runs/12006222224
 
 MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/12006222208
 
+</details>
+
 **2025-02-14**
 
 In addition includes latest update #1473, #1477 #1478, #1479 #1480, #1482 from the Kliment's master repository.
 
+<details>
 Windows:  https://github.com/DivingDuck/Printrun/actions/runs/13326591501
 
 MacOS: N/A
 
 Wheels: N/A
 
+</details>
+
+**2025-02-18**
+
+In addition includes latest update #1483 from the Kliment's master repository.
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13388942224
+
+MacOS: N/A
+
+Wheels: N/A
+
+</details>
 
 
 ### Branch [PythonSupport3.12_3.13](https://github.com/DivingDuck/Printrun/tree/PythonSupport3.12_3.13)
@@ -656,13 +685,36 @@ Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13332799938
 
 </details>
 
+**2025-02-18**
+
+New updates:
+
+- Merge latest changes from master branch
+- pronsole.py:
+   Update the log string as mentioned
+- utils.py:
+   macOS: search translation folder and files on the same place where the binary file is located, it acts now same as for Windows
+- README.md:
+   Update chapter Translating Pronterface, add information where Pronterface look for translation files
+- Update all translation files:
+   Because of code changes and change of one menu string for platter in German translation to be more specific.
+- release_windows.bat:
+   Add copy README.md to the distribution folder
+
+<details>
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13393301039
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13393301021
+
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13393301011
+</details>
+
+
 **Latest Pre-Releases:**
 
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/13332799964
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13393301039
 
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13332799975
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13393301021
 
-Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13332799938
-
-Scroll to bottom and choose one of the artifacts.
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13393301011
 
