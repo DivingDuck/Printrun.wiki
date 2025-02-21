@@ -396,8 +396,21 @@ Wheels: N/A
 
 </details>
 
+**2025-02-20**
+In addition includes latest update #1465
 
-### Branch [PythonSupport3.12_3.13](https://github.com/DivingDuck/Printrun/tree/PythonSupport3.12_3.13)
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13453273519
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13453273514
+
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13453273463
+
+</details>
+
+
+### Branch [PythonSupport3.12_3.13](https://github.com/DivingDuck/Printrun/tree/PythonSupport3.12_3.13)(is outdated pls. use branch master)
 
 <details>
 
@@ -405,7 +418,7 @@ Wheels: N/A
 
 Based on Release 2.2.0.
 
-Initial build, add Python 3.12 and 3.13 support for Windows builds. Build with 3.13 is still experimental. It builds the binaries but due to compiling errors in library pyglet version 1.5.29 we miss the support for 3D visualization. Beside this Pronterface and Pronsole is fully functional.
+Initial build of PR #1465, add Python 3.12 and 3.13 support for Windows builds. Build with 3.13 is still experimental. It builds the binaries but due to compiling errors in library pyglet version 1.5.29 we miss the support for 3D visualization. Beside this Pronterface and Pronsole is fully functional.
 
 <details>
 
@@ -532,8 +545,6 @@ MacOS: https://github.com/DivingDuck/Printrun/actions/runs/11872868353
 Windows: https://github.com/DivingDuck/Printrun/actions/runs/11877978984
 
 MacOS: https://github.com/DivingDuck/Printrun/actions/runs/11877978982
-
-</details>
 
 </details>
 
@@ -702,19 +713,26 @@ New updates:
    Add copy README.md to the distribution folder
 
 <details>
+
 Windows: https://github.com/DivingDuck/Printrun/actions/runs/13393301039
 
 MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13393301021
 
 Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13393301011
+
 </details>
 
+</details>
+
+**2025-02-20**
+
+Changes are merged into original master repository from Kliment and back into my master branch
 
 **Latest Pre-Releases:**
 
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/13393301039
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13453273519
 
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13393301021
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13453273514
 
-Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13393301011
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13453273463
 
