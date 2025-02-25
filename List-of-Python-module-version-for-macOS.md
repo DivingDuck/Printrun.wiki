@@ -3,7 +3,7 @@ We try to use in general only the latest actual module versions with Python 3.13
 
 Supported combinations of macOS platform and Python versions are:
 
-Platform | Python | x64 | macOS 12.7.6<sup>[1]</sup> | macOS 15.1.1<sup>[2]</sup>
+Platform | Python | x64 | macOS 12.7.6 <sup><a name="1">[1]</a></sup> | macOS 15.1.1 <sup><a name="2">[2]</a></sup> 
 -------- | ------ | --- | ---------------- | ----------------
 macos-13 | py 3.10 | ok | untested | untested
 macos-13 | py 3.11 | ok | yes | yes
@@ -18,9 +18,9 @@ macos-15 | py 3.11 | ok | no | yes
 macos-15 | py 3.12 | ok | no | yes
 macos-15 | py 3.13 | ok | no | yes
 
-<sup>[1]</sup> Tested on a 2015 Intel Macbook
+<sup>[[1]](#1)</sup> Tested on a 2015 Intel Macbook
 
-<sup>[2]</sup> Tested on a 2022 M2 Macbook
+<sup>[[2]](#2)</sup> Tested on a 2022 M2 Macbook
 
 https://github.com/kliment/Printrun/pull/1465#issuecomment-2546993438
 
