@@ -734,6 +734,10 @@ Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13453273463
 
 In addition includes latest update #1483 from the Kliment's master repository.
 
+**2025-08-21**
+
+In addition includes latest updates from the Kliment's master repository (#1484, #1486, #1487, #1497).
+
 
 **Latest Pre-Releases:**
 
