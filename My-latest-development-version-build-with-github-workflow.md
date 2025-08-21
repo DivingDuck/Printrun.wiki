@@ -60,9 +60,10 @@ Latest update from Kliment [Look in imagefile and pixmap paths as created by pip
 
 
 ### Branch TestPython3.10 (is outdated pls. use branch master):
-This branch is based on branch test. Plan is to transfer the changes to the branch test later after some tests and then delete this branch.
 
 <details>
+
+This branch is based on branch test. Plan is to transfer the changes to the branch test later after some tests and then delete this branch.
 
 **Source code**
 https://github.com/DivingDuck/Printrun/tree/testPython3.10
@@ -285,130 +286,6 @@ Changes are merged into original master repository from Kliment and back into my
 https://github.com/DivingDuck/Printrun/actions/runs/9251122277
 
 </details>
-
-### Branch master
-
-<details>
-
-**2023-02-03**
-
-Branch master is now updated with all changes from branch Test and testPython3.10. In addition all updates from here are now integrated in the [original repository from Kliment](https://github.com/kliment/Printrun) and updated with the latest additional changes from there.
-
-**Source code**
-https://github.com/DivingDuck/Printrun/tree/master
-
-In addition update submodule PrintrunGTK3 via:
-
-> `git submodule update --init --recursive`
-
-(See updated [Windows install instructions](https://github.com/DivingDuck/Printrun/tree/master#windows-1))
-
-**Pre-Releases:**
-
-https://github.com/DivingDuck/Printrun/actions/runs/4082620553
-
-**2023-02-12**
-
-Updated translation templates, German translation and solve issue #1295 and #1300 (Logging error):
-
-<details>
-In case you get the error `--- Logging error ---`: The workaround is to set the logging path manually to an exiting location. See issue: https://github.com/kliment/Printrun/issues/1295
-
-![LogPath](https://user-images.githubusercontent.com/8143022/214117942-aaf9c994-f3e9-4a3f-b8a5-34b8ea6b692b.PNG)
-</details>
-
-Changes are merged into original repository from Kliment.
-
-https://github.com/DivingDuck/Printrun/actions/runs/4157051559
-
-**2023-03-29**
-
-Based on the official release version 2.0.0.
-
-In addition includes latest updates from the original repository and exchange of module pyreadline to pyreadline3. See issue https://github.com/kliment/Printrun/issues/1332
-
-<details>
-**https://github.com/DivingDuck/Printrun/actions/runs/4558644633**
-</details>
-
-**2024-05-27**
-
-Based on latest build before releasing 2.1.0
-
-<details>
-
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/9251508546
-
-MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/9251508548
-
-</details>
-
-**2024-10-24**
-
-Last build before releasing 2.2.0
-
-<details>
-
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/11502620811
-
-MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/11502620804
-
-</details>
-
-</details>
-
-**2024-11-25**
-
-In addition includes latest update #1314 from the Kliment's master repository.
-
-<details>
-
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/12006222224
-
-MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/12006222208
-
-</details>
-
-**2025-02-14**
-
-In addition includes latest update #1473, #1477 #1478, #1479 #1480, #1482 from the Kliment's master repository.
-
-<details>
-Windows:  https://github.com/DivingDuck/Printrun/actions/runs/13326591501
-
-MacOS: N/A
-
-Wheels: N/A
-
-</details>
-
-**2025-02-18**
-
-In addition includes latest update #1483 from the Kliment's master repository.
-
-<details>
-
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/13388942224
-
-MacOS: N/A
-
-Wheels: N/A
-
-</details>
-
-**2025-02-20**
-In addition includes latest update #1465
-
-<details>
-
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/13453273519
-
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13453273514
-
-Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13453273463
-
-</details>
-
 
 ### Branch [PythonSupport3.12_3.13](https://github.com/DivingDuck/Printrun/tree/PythonSupport3.12_3.13)(is outdated pls. use branch master)
 
@@ -722,17 +599,147 @@ Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13393301011
 
 </details>
 
-</details>
+
 
 **2025-02-20**
 
 Changes are merged into original master repository from Kliment and back into my master branch
 
-**Latest Pre-Releases:**
+</details>
+
+### Branch master
+
+<details>
+
+**2023-02-03**
+
+Branch master is now updated with all changes from branch Test and testPython3.10. In addition all updates from here are now integrated in the [original repository from Kliment](https://github.com/kliment/Printrun) and updated with the latest additional changes from there.
+
+**Source code**
+https://github.com/DivingDuck/Printrun/tree/master
+
+In addition update submodule PrintrunGTK3 via:
+
+> `git submodule update --init --recursive`
+
+(See updated [Windows install instructions](https://github.com/DivingDuck/Printrun/tree/master#windows-1))
+
+**Pre-Releases:**
+
+https://github.com/DivingDuck/Printrun/actions/runs/4082620553
+
+**2023-02-12**
+
+Updated translation templates, German translation and solve issue #1295 and #1300 (Logging error):
+
+<details>
+In case you get the error `--- Logging error ---`: The workaround is to set the logging path manually to an exiting location. See issue: https://github.com/kliment/Printrun/issues/1295
+
+![LogPath](https://user-images.githubusercontent.com/8143022/214117942-aaf9c994-f3e9-4a3f-b8a5-34b8ea6b692b.PNG)
+</details>
+
+Changes are merged into original repository from Kliment.
+
+https://github.com/DivingDuck/Printrun/actions/runs/4157051559
+
+**2023-03-29**
+
+Based on the official release version 2.0.0.
+
+In addition includes latest updates from the original repository and exchange of module pyreadline to pyreadline3. See issue https://github.com/kliment/Printrun/issues/1332
+
+<details>
+**https://github.com/DivingDuck/Printrun/actions/runs/4558644633**
+</details>
+
+**2024-05-27**
+
+Based on latest build before releasing 2.1.0
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/9251508546
+
+MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/9251508548
+
+</details>
+
+**2024-10-24**
+
+Last build before releasing 2.2.0
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/11502620811
+
+MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/11502620804
+
+</details>
+
+</details>
+
+**2024-11-25**
+
+In addition includes latest update #1314 from the Kliment's master repository.
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/12006222224
+
+MacOS12: https://github.com/DivingDuck/Printrun/actions/runs/12006222208
+
+</details>
+
+**2025-02-14**
+
+In addition includes latest update #1473, #1477 #1478, #1479 #1480, #1482 from the Kliment's master repository.
+
+<details>
+Windows:  https://github.com/DivingDuck/Printrun/actions/runs/13326591501
+
+MacOS: N/A
+
+Wheels: N/A
+
+</details>
+
+**2025-02-18**
+
+In addition includes latest update #1483 from the Kliment's master repository.
+
+<details>
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/13388942224
+
+MacOS: N/A
+
+Wheels: N/A
+
+</details>
+
+**2025-02-20**
+In addition includes latest update #1465
+
+<details>
 
 Windows: https://github.com/DivingDuck/Printrun/actions/runs/13453273519
 
 MacOS: https://github.com/DivingDuck/Printrun/actions/runs/13453273514
 
 Wheels: https://github.com/DivingDuck/Printrun/actions/runs/13453273463
+
+</details>
+
+**2025-02-20**
+
+In addition includes latest update #1483 from the Kliment's master repository.
+
+
+**Latest Pre-Releases:**
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/17122583626
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/17122583627
+
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/17122583447
 
