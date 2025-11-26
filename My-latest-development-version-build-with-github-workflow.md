@@ -607,7 +607,31 @@ Changes are merged into original master repository from Kliment and back into my
 
 </details>
 
-### Branch master
+### Branch [Python-support-3.14](https://github.com/DivingDuck/Printrun/tree/Python-support-3.14)
+
+<details>
+
+**2025-11-15**
+[Add Python 3.14 as default for local Windows build script](https://github.com/DivingDuck/Printrun/commit/9f80d174823e8981d3ee5cdc1073d7f5828a158a)
+
+**2025-11-23**
+Update Github workflow script for Windows binary and pyproject.toml
+
+</details>
+
+**2025-11-27**
+Include latest update from Branch Master (deps updates)
+
+**Latest Pre-Releases for Branch Python-support-3.14**
+
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/19719290231
+
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/19719290232
+
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/19719290215
+
+
+## Branch master
 
 <details>
 
@@ -675,12 +699,15 @@ In addition includes latest update #1483 from the Kliment's master repository.
 
 In addition includes latest updates from the Kliment's master repository (#1484, #1486, #1487, #1497).
 
+**2025-11-26**
+
+Sync latest updates from the Kliment's master repository (deps updates)
 
 **Latest Pre-Releases:**
 
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/17122583626
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/19718973798
 
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/17122583627
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/19718973790
 
-Wheels: https://github.com/DivingDuck/Printrun/actions/runs/17122583447
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/19718973659
 
