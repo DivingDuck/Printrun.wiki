@@ -617,18 +617,22 @@ Changes are merged into original master repository from Kliment and back into my
 **2025-11-23**
 Update Github workflow script for Windows binary and pyproject.toml
 
-</details>
-
 **2025-11-27**
 Include latest update from Branch Master (deps updates)
 
+</details>
+
+**2025-12-06**
+Remove workaround for regression in pyinstaller with pefile != 2024.8.26. This is solved with the actual version 6.17.0 of pyinstaller. This applies only local windows builds with script release_windows.bat
+
+
 **Latest Pre-Releases for Branch Python-support-3.14**
 
-Windows: https://github.com/DivingDuck/Printrun/actions/runs/19719290231
+Windows: https://github.com/DivingDuck/Printrun/actions/runs/19993957823
 
-MacOS: https://github.com/DivingDuck/Printrun/actions/runs/19719290232
+MacOS: https://github.com/DivingDuck/Printrun/actions/runs/19993957820
 
-Wheels: https://github.com/DivingDuck/Printrun/actions/runs/19719290215
+Wheels: https://github.com/DivingDuck/Printrun/actions/runs/19993957764
 
 
 ## Branch master
